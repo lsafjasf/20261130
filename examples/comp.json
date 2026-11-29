@@ -1,0 +1,5 @@
+{
+  "sequence": "renders/shot_010/beauty.####.exr",
+  "frame_range": [1001, 1048],
+  "required_aovs": ["beauty", "depth", "matte"]
+}

@@ -1,0 +1,7 @@
+{
+  "aovs": {
+    "beauty": {"channels": ["R", "G", "B"], "types": ["half", "float"]},
+    "depth": {"channels": [["Z", "depth.Z"]], "types": ["float"]},
+    "matte": {"channels": [["A", "matte.A"]], "types": ["half", "float"]}
+  }
+}
