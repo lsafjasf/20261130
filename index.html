@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="物理端口、逻辑源、备份源与交叉点统一映射的导播路由控制台"
+    />
+    <title>Signal Desk · 交叉点映射台</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="ambient ambient-a"></div>
+    <div class="ambient ambient-b"></div>
+
+    <div class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="Signal Desk 首页">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 38 38" role="img">
+              <path d="M5 21h6l3-9 5 18 4-13 3 7h7" />
+            </svg>
+          </span>
+          <span class="brand-copy">
+            <strong>SIGNAL DESK</strong>
+            <small>ROUTING &amp; SWITCHING</small>
+          </span>
+        </a>
+
+        <div class="topbar-right">
+          <div class="clock-block">
+            <span class="live-dot"></span>
+            <span>LIVE</span>
+            <time id="clock">--:--:--</time>
+          </div>
+          <div class="health-chips" id="healthChips" aria-live="polite"></div>
+        </div>
+      </header>
+
+      <main>
+        <section class="hero">
+          <div class="hero-copy">
+            <p class="eyebrow">CROSSPOINT MAP / 2026</p>
+            <h1>每一路画面，<br /><em>来源可证。</em></h1>
+            <p class="hero-description">
+              物理端口、逻辑标签、备份链路与当前交叉点统一解析。
+              彩条保持期间，控制意图与实际上屏源分开呈现。
+            </p>
+            <div class="hero-meta">
+              <span><i class="pulse-icon"></i> 1 秒轮询</span>
+              <span>IEC 62443 · 只读校验</span>
+              <span>4 路输出在线</span>
+            </div>
+          </div>
+          <div class="hero-signal" aria-hidden="true">
+            <span>ON AIR</span>
+            <svg viewBox="0 0 320 92">
+              <path
+                class="wave wave-muted"
+                d="M0 46h24l8-18 11 38 12-49 12 58 14-41 10 21 13-9 14 26 11-33 14 12 12-24 14 43 13-27 11 16 15-8 13 22 12-31 13 9 11-14 13 28 13-12 10 6 14-10 13 15 9-7h14"
+              />
+              <path
+                class="wave wave-main"
+                d="M0 46h24l8-18 11 38 12-49 12 58 14-41 10 21 13-9 14 26 11-33 14 12 12-24 14 43 13-27 11 16 15-8 13 22 12-31 13 9 11-14 13 28 13-12 10 6 14-10 13 15 9-7h14"
+              />
+            </svg>
+            <div class="hero-ticks">
+              <span>0</span><span>15</span><span>30</span><span>45</span
+              ><span>60</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="on-air-section">
+          <article class="on-air-card" id="onAirCard">
+            <div class="on-air-head">
+              <div>
+                <p class="section-kicker">PROGRAM OUTPUT</p>
+                <h2>节目主输出</h2>
+              </div>
+              <div id="onAirState"></div>
+            </div>
+            <div class="on-air-body">
+              <div class="on-air-identity">
+                <span class="micro-label">当前实际上屏</span>
+                <div class="on-air-title-row">
+                  <span class="source-glyph" id="onAirGlyph">B</span>
+                  <div>
+                    <h3 id="onAirName">标准彩条</h3>
+                    <p id="onAirCode">BARS · SRC-BARS</p>
+                  </div>
+                </div>
+                <p class="on-air-note" id="onAirNote"></p>
+                <div class="signal-facts" id="onAirFacts"></div>
+              </div>
+              <div class="signal-window" id="signalWindow">
+                <div class="window-grid" aria-hidden="true"></div>
+                <div class="window-label">
+                  <span id="windowDest">PGM</span>
+                  <span id="windowStatus">ON AIR</span>
+                </div>
+                <div class="window-source" id="windowSource">BARS</div>
+              </div>
+            </div>
+            <div class="on-air-footer" id="onAirFooter"></div>
+          </article>
+        </section>
+
+        <div class="workspace">
+          <div class="workspace-main">
+            <article class="panel mapping-panel">
+              <header class="panel-head">
+                <div>
+                  <p class="section-kicker">SOURCE REGISTRY</p>
+                  <h2>端口与来源映射</h2>
+                </div>
+                <div class="panel-tools">
+                  <span class="legend-dot online"></span>信号正常
+                  <span class="legend-dot offline"></span>无信号
+                </div>
+              </header>
+              <div class="table-scroll">
+                <table class="mapping-table">
+                  <thead>
+                    <tr>
+                      <th>物理端口</th>
+                      <th>逻辑源</th>
+                      <th>备份源</th>
+                      <th>当前交叉点</th>
+                      <th>判定</th>
+                    </tr>
+                  </thead>
+                  <tbody id="mappingBody"></tbody>
+                </table>
+              </div>
+            </article>
+
+            <article class="panel matrix-panel">
+              <header class="panel-head">
+                <div>
+                  <p class="section-kicker">CROSSPOINT MATRIX</p>
+                  <h2>交叉点矩阵</h2>
+                </div>
+                <div class="panel-tools matrix-hint">
+                  点选载入预检，不立即切换
+                </div>
+              </header>
+              <div class="matrix-scroll" id="matrixScroll"></div>
+              <footer class="matrix-footer">
+                <span><i class="matrix-key current"></i>当前交叉点</span>
+                <span><i class="matrix-key staged"></i>预检目标</span>
+                <span><i class="matrix-key backup"></i>备份源</span>
+              </footer>
+            </article>
+          </div>
+
+          <aside class="workspace-side">
+            <article class="panel preflight-panel">
+              <header class="panel-head">
+                <div>
+                  <p class="section-kicker">SAFE SWITCH</p>
+                  <h2>切换预检</h2>
+                </div>
+                <span class="secure-badge">
+                  <svg viewBox="0 0 16 16" aria-hidden="true">
+                    <path d="M8 1.5 13 3.5v4.2c0 3.2-2.1 5.6-5 6.8-2.9-1.2-5-3.6-5-6.8V3.5L8 1.5Z" />
+                    <path d="m5.7 7.9 1.5 1.5 3.1-3.2" />
+                  </svg>
+                  强制预检
+                </span>
+              </header>
+
+              <div class="field-group">
+                <span class="field-label">目标输出</span>
+                <div class="destination-tabs" id="destinationTabs"></div>
+              </div>
+
+              <label class="field-group" for="sourceSelect">
+                <span class="field-label">预选逻辑源</span>
+                <span class="select-wrap">
+                  <select id="sourceSelect"></select>
+                  <svg viewBox="0 0 16 16" aria-hidden="true">
+                    <path d="m4 6 4 4 4-4" />
+                  </svg>
+                </span>
+              </label>
+
+              <label class="hold-toggle">
+                <span>
+                  <strong>保持彩条输出</strong>
+                  <small>仅保留画面，不改变预选源标签</small>
+                </span>
+                <input type="checkbox" id="barsHoldToggle" />
+                <i aria-hidden="true"></i>
+              </label>
+
+              <div class="preflight-result" id="preflightResult" aria-live="polite">
+                <div class="final-label-row">
+                  <span class="field-label">切换后最终来源</span>
+                  <span class="validation-badge" id="validationBadge"></span>
+                </div>
+                <div class="final-source-card" id="finalSourceCard">
+                  <div class="final-accent"></div>
+                  <span class="final-glyph" id="finalGlyph">B</span>
+                  <div class="final-copy">
+                    <strong id="finalName">标准彩条</strong>
+                    <span id="finalPort">P04 · INT 4</span>
+                  </div>
+                  <span class="final-code" id="finalCode">BARS</span>
+                </div>
+
+                <div class="resolve-chain" id="resolveChain"></div>
+                <div class="intent-row" id="intentRow"></div>
+                <div class="issue-list" id="issueList"></div>
+              </div>
+
+              <button class="apply-button" id="applyButton" type="button">
+                <span>执行切换</span>
+                <svg viewBox="0 0 20 20" aria-hidden="true">
+                  <path d="M4 10h11M11 5l5 5-5 5" />
+                </svg>
+              </button>
+              <p class="apply-note" id="applyNote"></p>
+            </article>
+
+            <article class="panel detection-panel">
+              <header class="panel-head compact">
+                <div>
+                  <p class="section-kicker">TOPOLOGY CHECK</p>
+                  <h2>链路检测</h2>
+                </div>
+                <button class="icon-button" id="rescanButton" type="button" title="重新检测">
+                  <svg viewBox="0 0 18 18" aria-hidden="true">
+                    <path d="M15.2 7.3A6.4 6.4 0 1 0 15 11" />
+                    <path d="M15.5 3v4.5H11" />
+                  </svg>
+                </button>
+              </header>
+              <div id="detectionBody"></div>
+            </article>
+          </aside>
+        </div>
+      </main>
+
+      <footer class="footer">
+        <span>SIGNAL DESK / ROUTER CONTROL PLANE</span>
+        <span>映射版本 2026.11.30 · 本地演示数据</span>
+      </footer>
+    </div>
+
+    <div class="toast-region" id="toastRegion" aria-live="polite"></div>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
