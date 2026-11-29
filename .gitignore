@@ -1,0 +1,4 @@
+/cardaudit
+*.out
+/manifests/
+/reconcile-report.json
