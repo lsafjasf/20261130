@@ -1,0 +1,435 @@
+{
+  "old_revision": "cut-v1",
+  "new_revision": "cut-v2",
+  "fps": 25,
+  "summary": {
+    "resolved": 1,
+    "ambiguous": 4,
+    "unmatched": 1,
+    "total": 6
+  },
+  "results": [
+    {
+      "annotation_id": "note-1-moved",
+      "status": "resolved",
+      "placement": {
+        "clip_id": "sc1",
+        "track": 0,
+        "start": {
+          "frame": 375,
+          "timecode": "00:00:15:00"
+        }
+      },
+      "candidates": [
+        {
+          "clip_id": "sc1",
+          "track": 0,
+          "start": {
+            "frame": 375,
+            "timecode": "00:00:15:00"
+          },
+          "score": 0.9,
+          "signals": [
+            {
+              "code": "source_exact",
+              "message": "source range match: src-interview[50,250) contains source frame 125",
+              "weight": 0.55
+            },
+            {
+              "code": "content_exact",
+              "message": "content fingerprint exact match (a1b2c3d400000000)",
+              "weight": 0.25
+            },
+            {
+              "code": "clip_id",
+              "message": "clip id preserved across revisions: sc1",
+              "weight": 0.1
+            }
+          ]
+        }
+      ],
+      "trace": [
+        "anchor: derived source src-interview@125 from old clip sc1 timeline position 125",
+        "decision: unique source match on sc1 at timeline frame 375 (score 0.900)"
+      ],
+      "original": {
+        "id": "note-1-moved",
+        "author": "director",
+        "text": "采访这句情绪好，保留完整停顿",
+        "start": {
+          "old_clip_id": "sc1",
+          "old_timeline_frame": "00:00:05:00",
+          "frame_hash": "a1b2c3d400000000"
+        },
+        "created": "2026-11-28T09:00:00Z"
+      },
+      "annotation": {
+        "id": "note-1-moved",
+        "author": "director",
+        "text": "采访这句情绪好，保留完整停顿",
+        "start": {
+          "old_clip_id": "sc1",
+          "old_timeline_frame": 125,
+          "source_id": "src-interview",
+          "source_frame": 125,
+          "frame_hash": "a1b2c3d400000000"
+        },
+        "created": "2026-11-28T09:00:00Z"
+      }
+    },
+    {
+      "annotation_id": "note-2-moved",
+      "status": "ambiguous",
+      "candidates": [
+        {
+          "clip_id": "broll-use-1",
+          "track": 0,
+          "start": {
+            "frame": 600,
+            "timecode": "00:00:24:00"
+          },
+          "score": 0.8,
+          "signals": [
+            {
+              "code": "source_exact",
+              "message": "source range match: src-broll[0,200) contains source frame 100",
+              "weight": 0.55
+            },
+            {
+              "code": "content_exact",
+              "message": "content fingerprint exact match (b2c3d4e500000000)",
+              "weight": 0.25
+            }
+          ]
+        },
+        {
+          "clip_id": "broll-use-2",
+          "track": 1,
+          "start": {
+            "frame": 1100,
+            "timecode": "00:00:44:00"
+          },
+          "score": 0.8,
+          "signals": [
+            {
+              "code": "source_exact",
+              "message": "source range match: src-broll[0,200) contains source frame 100",
+              "weight": 0.55
+            },
+            {
+              "code": "content_exact",
+              "message": "content fingerprint exact match (b2c3d4e500000000)",
+              "weight": 0.25
+            }
+          ]
+        }
+      ],
+      "warnings": [
+        "top candidates tie within 0.10 (likely re-used source material); no silent snap"
+      ],
+      "trace": [
+        "anchor: derived source src-broll@100 from old clip sc2 timeline position 350",
+        "decision: tied source candidates -\u003e ambiguous(tie)"
+      ],
+      "original": {
+        "id": "note-2-moved",
+        "author": "director",
+        "text": "空镜节奏再紧一点",
+        "start": {
+          "old_clip_id": "sc2",
+          "old_timeline_frame": "00:00:14:00",
+          "frame_hash": "b2c3d4e500000000"
+        }
+      },
+      "annotation": {
+        "id": "note-2-moved",
+        "author": "director",
+        "text": "空镜节奏再紧一点",
+        "start": {
+          "old_clip_id": "sc2",
+          "old_timeline_frame": 350,
+          "source_id": "src-broll",
+          "source_frame": 100,
+          "frame_hash": "b2c3d4e500000000"
+        }
+      }
+    },
+    {
+      "annotation_id": "note-3-reused",
+      "status": "ambiguous",
+      "candidates": [
+        {
+          "clip_id": "broll-use-1",
+          "track": 0,
+          "start": {
+            "frame": 550,
+            "timecode": "00:00:22:00"
+          },
+          "score": 0.8,
+          "signals": [
+            {
+              "code": "source_exact",
+              "message": "source range match: src-broll[0,200) contains source frame 50",
+              "weight": 0.55
+            },
+            {
+              "code": "content_exact",
+              "message": "content fingerprint exact match (b2c3d4e500000000)",
+              "weight": 0.25
+            }
+          ]
+        },
+        {
+          "clip_id": "broll-use-2",
+          "track": 1,
+          "start": {
+            "frame": 1050,
+            "timecode": "00:00:42:00"
+          },
+          "score": 0.8,
+          "signals": [
+            {
+              "code": "source_exact",
+              "message": "source range match: src-broll[0,200) contains source frame 50",
+              "weight": 0.55
+            },
+            {
+              "code": "content_exact",
+              "message": "content fingerprint exact match (b2c3d4e500000000)",
+              "weight": 0.25
+            }
+          ]
+        }
+      ],
+      "warnings": [
+        "top candidates tie within 0.10 (likely re-used source material); no silent snap"
+      ],
+      "trace": [
+        "decision: tied source candidates -\u003e ambiguous(tie)"
+      ],
+      "original": {
+        "id": "note-3-reused",
+        "author": "director",
+        "text": "这个 B-roll 用法确认是哪一次出现？",
+        "start": {
+          "old_clip_id": "sc2",
+          "old_timeline_frame": "00:00:12:00",
+          "source_id": "src-broll",
+          "source_frame": "00:00:02:00",
+          "frame_hash": "b2c3d4e500000000"
+        }
+      },
+      "annotation": {
+        "id": "note-3-reused",
+        "author": "director",
+        "text": "这个 B-roll 用法确认是哪一次出现？",
+        "start": {
+          "old_clip_id": "sc2",
+          "old_timeline_frame": 300,
+          "source_id": "src-broll",
+          "source_frame": 50,
+          "frame_hash": "b2c3d4e500000000"
+        }
+      }
+    },
+    {
+      "annotation_id": "note-4-split",
+      "status": "ambiguous",
+      "candidates": [
+        {
+          "clip_id": "arch-half-1",
+          "track": 0,
+          "start": {
+            "frame": 1275,
+            "timecode": "00:00:51:00"
+          },
+          "score": 0.8,
+          "signals": [
+            {
+              "code": "source_exact",
+              "message": "source range match: src-archival[0,75) contains source frame 25",
+              "weight": 0.55
+            },
+            {
+              "code": "content_exact",
+              "message": "content fingerprint exact match (d4e5f60700000000)",
+              "weight": 0.25
+            }
+          ],
+          "reasons": [
+            "covers one side of the split annotation range"
+          ],
+          "is_split": true
+        },
+        {
+          "clip_id": "arch-half-2",
+          "track": 0,
+          "start": {
+            "frame": 1525,
+            "timecode": "00:01:01:00"
+          },
+          "score": 0.25,
+          "signals": [
+            {
+              "code": "content_exact",
+              "message": "content fingerprint exact match (d4e5f60700000000)",
+              "weight": 0.25
+            }
+          ],
+          "reasons": [
+            "covers one side of the split annotation range"
+          ],
+          "is_split": true
+        }
+      ],
+      "warnings": [
+        "annotation range crosses a cut after the edit; candidate clips per side are returned instead of snapping"
+      ],
+      "trace": [
+        "decision: range spans multiple clips -\u003e ambiguous(split)"
+      ],
+      "original": {
+        "id": "note-4-split",
+        "author": "director",
+        "text": "资料片整段需要重新配乐",
+        "start": {
+          "old_clip_id": "sc4",
+          "old_timeline_frame": "00:00:31:00",
+          "source_id": "src-archival",
+          "source_frame": "00:00:01:00",
+          "frame_hash": "d4e5f60700000000"
+        },
+        "end": {
+          "old_clip_id": "sc4",
+          "old_timeline_frame": "00:00:34:00",
+          "source_id": "src-archival",
+          "source_frame": "00:00:04:00",
+          "frame_hash": "d4e5f60700000000"
+        }
+      },
+      "annotation": {
+        "id": "note-4-split",
+        "author": "director",
+        "text": "资料片整段需要重新配乐",
+        "start": {
+          "old_clip_id": "sc4",
+          "old_timeline_frame": 775,
+          "source_id": "src-archival",
+          "source_frame": 25,
+          "frame_hash": "d4e5f60700000000"
+        },
+        "end": {
+          "old_clip_id": "sc4",
+          "old_timeline_frame": 850,
+          "source_id": "src-archival",
+          "source_frame": 100,
+          "frame_hash": "d4e5f60700000000"
+        }
+      }
+    },
+    {
+      "annotation_id": "note-5-conflict",
+      "status": "ambiguous",
+      "candidates": [
+        {
+          "clip_id": "sc1",
+          "track": 0,
+          "start": {
+            "frame": 375,
+            "timecode": "00:00:15:00"
+          },
+          "score": 0.55,
+          "signals": [
+            {
+              "code": "source_exact",
+              "message": "source range match: src-interview[50,250) contains source frame 125",
+              "weight": 0.55
+            }
+          ],
+          "conflicts": [
+            "content conflict: annotation frame hash c3d4e5f6fffffff0 disagrees with clip sc1 hash a1b2c3d400000000"
+          ]
+        }
+      ],
+      "warnings": [
+        "source range and content fingerprint disagree; candidates retained for manual review"
+      ],
+      "trace": [
+        "decision: source/content conflict -\u003e ambiguous(conflict)"
+      ],
+      "original": {
+        "id": "note-5-conflict",
+        "author": "director",
+        "text": "画面内容与源时间码对不上，需要人工核对",
+        "start": {
+          "source_id": "src-interview",
+          "source_frame": "00:00:05:00",
+          "frame_hash": "c3d4e5f6fffffff0"
+        }
+      },
+      "annotation": {
+        "id": "note-5-conflict",
+        "author": "director",
+        "text": "画面内容与源时间码对不上，需要人工核对",
+        "start": {
+          "source_id": "src-interview",
+          "source_frame": 125,
+          "frame_hash": "c3d4e5f6fffffff0"
+        }
+      }
+    },
+    {
+      "annotation_id": "note-6-removed",
+      "status": "unmatched",
+      "candidates": [
+        {
+          "clip_id": "reimported",
+          "track": 0,
+          "start": {
+            "frame": 0,
+            "timecode": "00:00:00:00"
+          },
+          "score": 0.175,
+          "signals": [
+            {
+              "code": "content_perceptual",
+              "message": "content fingerprint perceptually close (hash 0f0f0f0f00000000 within hamming 6)",
+              "weight": 0.175
+            }
+          ]
+        }
+      ],
+      "warnings": [
+        "source range absent from new timeline; content candidates are near misses requiring manual confirmation"
+      ],
+      "trace": [
+        "anchor: old clip \"sc9\" no longer exists in old index; relying on stored anchor fields",
+        "decision: no source coverage -\u003e unmatched(near_miss)"
+      ],
+      "original": {
+        "id": "note-6-removed",
+        "author": "director",
+        "text": "原始素材 src-deleted-tape 已下线，疑似重新导入的修复带",
+        "start": {
+          "old_clip_id": "sc9",
+          "old_timeline_frame": "00:00:40:00",
+          "source_id": "src-deleted-tape",
+          "source_frame": "00:00:02:00",
+          "frame_hash": "0f0f0f0f00000006"
+        }
+      },
+      "annotation": {
+        "id": "note-6-removed",
+        "author": "director",
+        "text": "原始素材 src-deleted-tape 已下线，疑似重新导入的修复带",
+        "start": {
+          "old_clip_id": "sc9",
+          "old_timeline_frame": 1000,
+          "source_id": "src-deleted-tape",
+          "source_frame": 50,
+          "frame_hash": "0f0f0f0f00000006"
+        }
+      }
+    }
+  ]
+}

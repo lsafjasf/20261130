@@ -1,0 +1,49 @@
+Re-anchor report: cut-v1 -> cut-v2 (25 fps)
+summary: 1 resolved, 4 need review, 1 unmatched, 6 total
+
+[RESOLVED] note-1-moved "采访这句情绪好，保留完整停顿"
+  -> clip sc1 track 0 at 00:00:15:00
+  candidate clip sc1 track 0 at 00:00:15:00 score 0.900
+      - source_exact (w=0.55): source range match: src-interview[50,250) contains source frame 125
+      - content_exact (w=0.25): content fingerprint exact match (a1b2c3d400000000)
+      - clip_id (w=0.10): clip id preserved across revisions: sc1
+
+[AMBIGUOUS] note-2-moved "空镜节奏再紧一点"
+  ! top candidates tie within 0.10 (likely re-used source material); no silent snap
+  candidate clip broll-use-1 track 0 at 00:00:24:00 score 0.800
+      - source_exact (w=0.55): source range match: src-broll[0,200) contains source frame 100
+      - content_exact (w=0.25): content fingerprint exact match (b2c3d4e500000000)
+  candidate clip broll-use-2 track 1 at 00:00:44:00 score 0.800
+      - source_exact (w=0.55): source range match: src-broll[0,200) contains source frame 100
+      - content_exact (w=0.25): content fingerprint exact match (b2c3d4e500000000)
+
+[AMBIGUOUS] note-3-reused "这个 B-roll 用法确认是哪一次出现？"
+  ! top candidates tie within 0.10 (likely re-used source material); no silent snap
+  candidate clip broll-use-1 track 0 at 00:00:22:00 score 0.800
+      - source_exact (w=0.55): source range match: src-broll[0,200) contains source frame 50
+      - content_exact (w=0.25): content fingerprint exact match (b2c3d4e500000000)
+  candidate clip broll-use-2 track 1 at 00:00:42:00 score 0.800
+      - source_exact (w=0.55): source range match: src-broll[0,200) contains source frame 50
+      - content_exact (w=0.25): content fingerprint exact match (b2c3d4e500000000)
+
+[AMBIGUOUS] note-4-split "资料片整段需要重新配乐"
+  ! annotation range crosses a cut after the edit; candidate clips per side are returned instead of snapping
+  candidate clip arch-half-1 track 0 at 00:00:51:00 score 0.800 [split]
+      - source_exact (w=0.55): source range match: src-archival[0,75) contains source frame 25
+      - content_exact (w=0.25): content fingerprint exact match (d4e5f60700000000)
+      ? covers one side of the split annotation range
+  candidate clip arch-half-2 track 0 at 00:01:01:00 score 0.250 [split]
+      - content_exact (w=0.25): content fingerprint exact match (d4e5f60700000000)
+      ? covers one side of the split annotation range
+
+[AMBIGUOUS] note-5-conflict "画面内容与源时间码对不上，需要人工核对"
+  ! source range and content fingerprint disagree; candidates retained for manual review
+  candidate clip sc1 track 0 at 00:00:15:00 score 0.550
+      - source_exact (w=0.55): source range match: src-interview[50,250) contains source frame 125
+      x content conflict: annotation frame hash c3d4e5f6fffffff0 disagrees with clip sc1 hash a1b2c3d400000000
+
+[UNMATCHED] note-6-removed "原始素材 src-deleted-tape 已下线，疑似重新导入的修复带"
+  ! source range absent from new timeline; content candidates are near misses requiring manual confirmation
+  candidate clip reimported track 0 at 00:00:00:00 score 0.175
+      - content_perceptual (w=0.17): content fingerprint perceptually close (hash 0f0f0f0f00000000 within hamming 6)
+

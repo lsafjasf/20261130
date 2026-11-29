@@ -1,0 +1,22 @@
+{
+  "revision": "cut-v1",
+  "fps": 25,
+  "clips": [
+    {"id": "sc1", "source_id": "src-interview", "track": 0,
+     "source_in": "00:00:00:00", "source_out": "00:00:10:00",
+     "timeline_in": "00:00:00:00", "timeline_out": "00:00:10:00",
+     "content_hash": "a1b2c3d400000000"},
+    {"id": "sc2", "source_id": "src-broll", "track": 0,
+     "source_in": "00:00:00:00", "source_out": "00:00:08:00",
+     "timeline_in": "00:00:10:00", "timeline_out": "00:00:18:00",
+     "content_hash": "b2c3d4e500000000"},
+    {"id": "sc3", "source_id": "src-widetake", "track": 0,
+     "source_in": "00:00:00:00", "source_out": "00:00:12:00",
+     "timeline_in": "00:00:18:00", "timeline_out": "00:00:30:00",
+     "content_hash": "c3d4e5f600000000"},
+    {"id": "sc4", "source_id": "src-archival", "track": 0,
+     "source_in": "00:00:00:00", "source_out": "00:00:06:00",
+     "timeline_in": "00:00:30:00", "timeline_out": "00:00:36:00",
+     "content_hash": "d4e5f60700000000"}
+  ]
+}
