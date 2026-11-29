@@ -1,0 +1,21 @@
+{
+  "name": "cut_to_camera2_transactional",
+  "description": "切 CAM2 机位并音频跟随；任一步失败则整体回滚到最后完整场景",
+  "steps": [
+    {
+      "name": "cut_program_to_cam2",
+      "action": "cut_to",
+      "params": { "camera": "CAM2" },
+      "expect": { "program": "CAM2" },
+      "compensation": { "action": "cut_to", "params": { "camera": "CAM1" } }
+    },
+    {
+      "name": "audio_follow_cam2",
+      "action": "audio_follow",
+      "params": { "source": "CAM2" },
+      "requires": ["cut_program_to_cam2"],
+      "expect": { "audio_source": "CAM2" },
+      "compensation": { "action": "audio_follow", "params": { "source": "CAM1" } }
+    }
+  ]
+}
