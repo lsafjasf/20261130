@@ -1,0 +1,151 @@
+{
+  "frame_rate": "24",
+  "shots": [
+    {
+      "id": "SH010",
+      "conform_id": "SH010",
+      "head_frame": 1001,
+      "tail_frame": 1048,
+      "overlay_regions": [
+        {
+          "name": "subtitle",
+          "x": 30,
+          "y": 68,
+          "width": 100,
+          "height": 16
+        },
+        {
+          "name": "logo",
+          "x": 130,
+          "y": 3,
+          "width": 28,
+          "height": 16
+        }
+      ],
+      "deliveries": [
+        {
+          "name": "burn_v1",
+          "shot_id": "SH010",
+          "kind": "burned_in",
+          "provenance": "burned_source",
+          "head_frame": 1001,
+          "tail_frame": 1048,
+          "frames": {
+            "head": "frames/SH010_burn_head.png",
+            "tail": "frames/SH010_burn_tail.png"
+          },
+          "overlays": {
+            "subtitles": true,
+            "logo": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "SH020",
+      "conform_id": "SH020",
+      "head_frame": 2101,
+      "tail_frame": 2196,
+      "overlay_regions": [
+        {
+          "name": "subtitle",
+          "x": 30,
+          "y": 68,
+          "width": 100,
+          "height": 16
+        },
+        {
+          "name": "logo",
+          "x": 130,
+          "y": 3,
+          "width": 28,
+          "height": 16
+        }
+      ],
+      "deliveries": [
+        {
+          "name": "burn_v1",
+          "shot_id": "SH020",
+          "kind": "burned_in",
+          "provenance": "burned_source",
+          "head_frame": 2101,
+          "tail_frame": 2196,
+          "frames": {
+            "head": "frames/SH020_burn_head.png",
+            "tail": "frames/SH020_burn_tail.png"
+          },
+          "overlays": {
+            "subtitles": true,
+            "logo": true
+          }
+        },
+        {
+          "name": "clean_v2",
+          "shot_id": "SH020",
+          "kind": "textless",
+          "provenance": "camera_original",
+          "head_frame": 2101,
+          "tail_frame": 2196,
+          "frames": {
+            "head": "frames/SH020_clean_head.png",
+            "tail": "frames/SH020_clean_tail.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SH030",
+      "conform_id": "SH030",
+      "head_frame": 3201,
+      "tail_frame": 3250,
+      "overlay_regions": [
+        {
+          "name": "subtitle",
+          "x": 30,
+          "y": 68,
+          "width": 100,
+          "height": 16
+        },
+        {
+          "name": "logo",
+          "x": 130,
+          "y": 3,
+          "width": 28,
+          "height": 16
+        }
+      ],
+      "deliveries": [
+        {
+          "name": "burn_v1",
+          "shot_id": "SH030",
+          "kind": "burned_in",
+          "provenance": "burned_source",
+          "head_frame": 3201,
+          "tail_frame": 3250,
+          "frames": {
+            "head": "frames/SH030_burn_head.png",
+            "tail": "frames/SH030_burn_tail.png"
+          },
+          "overlays": {
+            "subtitles": true,
+            "logo": true
+          }
+        },
+        {
+          "name": "clean_v2",
+          "shot_id": "SH030",
+          "kind": "textless",
+          "provenance": "camera_original",
+          "head_frame": 3201,
+          "tail_frame": 3250,
+          "frames": {
+            "head": "frames/SH030_clean_head.png",
+            "tail": "frames/SH030_clean_tail.png"
+          },
+          "operation": "erase",
+          "derived_from": "burn_v1"
+        }
+      ]
+    }
+  ]
+}
