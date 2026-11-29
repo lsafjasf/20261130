@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="带滞回的多路输入健康状态与安全恢复演示"
+    />
+    <title>Signal Desk · 多路输入健康</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="ambient ambient-a"></div>
+    <div class="ambient ambient-b"></div>
+
+    <header class="topbar">
+      <a class="brand" href="/" aria-label="Signal Desk home">
+        <span class="brand-mark" aria-hidden="true">
+          <i></i><i></i><i></i>
+        </span>
+        <span>
+          <strong>Signal Desk</strong>
+          <small>INPUT HEALTH CONSOLE</small>
+        </span>
+      </a>
+      <div class="clock-panel">
+        <span class="pulse-dot"></span>
+        <span id="system-clock">--:--:--</span>
+        <span class="clock-label">LOCAL</span>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">MULTI-INPUT / 4 SOURCES</p>
+          <h1>信号状态，不再一断就红。</h1>
+          <p class="lede">
+            短帧缺口保持末帧，路由查询超时保留播放，只有持续确认的源离线才进入
+            <strong>No Signal</strong>。恢复时重新建立会话水位，旧帧不会回放。
+          </p>
+        </div>
+        <div class="hero-actions" aria-label="全局故障模拟">
+          <button class="action primary" id="simulate-refresh" type="button">
+            <span class="action-icon">↻</span>
+            模拟短暂刷新
+          </button>
+          <button class="action" id="simulate-route" type="button">
+            <span class="action-icon">⌁</span>
+            路由查询超时
+          </button>
+          <button class="action danger" id="recover-all" type="button">
+            <span class="action-icon">✓</span>
+            全部恢复
+          </button>
+        </div>
+      </section>
+
+      <section class="summary" aria-label="状态概览">
+        <div class="summary-item">
+          <span class="summary-value" id="stat-live">0</span>
+          <span class="summary-label"><i class="tone-live"></i>直播中</span>
+        </div>
+        <div class="summary-item">
+          <span class="summary-value" id="stat-refreshing">0</span>
+          <span class="summary-label"><i class="tone-warn"></i>刷新中</span>
+        </div>
+        <div class="summary-item">
+          <span class="summary-value" id="stat-route">0</span>
+          <span class="summary-label"><i class="tone-route"></i>路由未知</span>
+        </div>
+        <div class="summary-item">
+          <span class="summary-value" id="stat-offline">0</span>
+          <span class="summary-label"><i class="tone-offline"></i>确认离线</span>
+        </div>
+        <div class="summary-item">
+          <span class="summary-value" id="stat-recovering">0</span>
+          <span class="summary-label"><i class="tone-recover"></i>恢复校验</span>
+        </div>
+        <div class="summary-rule">
+          <span>OFFLINE GATE</span>
+          <strong>2 次确认 · 持续 2.5s</strong>
+        </div>
+      </section>
+
+      <section class="inputs-section">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">LIVE WALL</p>
+            <h2>输入监看</h2>
+          </div>
+          <p class="section-note">
+            画面只由通过帧门控的新帧驱动。状态滞回结果见每张卡片的诊断行。
+          </p>
+        </div>
+        <div class="input-grid" id="input-grid"></div>
+      </section>
+
+      <section class="rules">
+        <div class="rules-copy">
+          <p class="eyebrow">STATE POLICY</p>
+          <h2>三种故障，三条不同路径。</h2>
+          <p>
+            控制面不确定不能冒充数据面离线。状态只向证据充分的方向迁移，并通过停留时间避免抖动。
+          </p>
+        </div>
+        <div class="rule-grid">
+          <article class="rule-card warn">
+            <span class="rule-number">01</span>
+            <h3>帧短缺口</h3>
+            <p>超过 1s 无新帧进入“刷新中”，保留最后画面；新帧稳定 500ms 后回到直播。</p>
+            <code>refreshing → live</code>
+          </article>
+          <article class="rule-card route">
+            <span class="rule-number">02</span>
+            <h3>路由查询超时</h3>
+            <p>连续 2 次查询超时只标记路由未知，不增加离线证据，也不关闭已有帧通道。</p>
+            <code>route = timeout</code>
+          </article>
+          <article class="rule-card offline">
+            <span class="rule-number">03</span>
+            <h3>真实源离线</h3>
+            <p>仅显式离线响应可累计证据；2 次确认且持续 2.5s 才进入 No Signal。</p>
+            <code>2 × offline + 2.5s</code>
+          </article>
+        </div>
+      </section>
+
+      <section class="recovery-note">
+        <div class="recovery-icon">⌁</div>
+        <div>
+          <p class="eyebrow">SAFE RECOVERY</p>
+          <h2>恢复不是续播，是重新开门。</h2>
+        </div>
+        <p>
+          路由恢复后先清空旧画面，再按新 <code>sessionId</code> 与路由
+          <code>headSequence</code> 重新开门。至少 2 个新帧、1.5s 稳定校验通过后才回到直播。
+        </p>
+      </section>
+    </main>
+
+    <div class="toast-stack" id="toasts" aria-live="polite"></div>
+    <script type="module" src="/src/app.js"></script>
+  </body>
+</html>

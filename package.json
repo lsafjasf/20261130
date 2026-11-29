@@ -1,0 +1,11 @@
+{
+  "name": "input-health-monitor",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test",
+    "check": "node --check src/input-health.js && node --check src/frame-gate.js && node --check src/signal-controller.js && node --check src/app.js"
+  }
+}
