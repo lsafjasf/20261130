@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="CUTLINE 拟音 spotting 工作台：跨片段声音关系、切点审查与可重放导出。"
+    />
+    <title>CUTLINE · 拟音 Spotting 工作台</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='16' fill='%23161b1c'/%3E%3Cpath d='M10 13v6m4-9v12m4-7v2m4-5v8' stroke='%23f0b25c' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="ambient-glow" aria-hidden="true"></div>
+    <div class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="CUTLINE 首页">
+          <span class="brand-mark" aria-hidden="true">
+            <span></span><span></span><span></span><span></span><span></span>
+          </span>
+          <span class="brand-copy">
+            <strong>CUTLINE</strong>
+            <small>FOLEY SPOTTING</small>
+          </span>
+        </a>
+
+        <div class="scene-breadcrumb">
+          <span class="crumb-muted" id="crumb-episode">EP04</span>
+          <span class="crumb-slash">/</span>
+          <span id="crumb-scene">S03</span>
+          <span class="scene-title" id="crumb-title">门廊对峙</span>
+          <span class="version-chip">拆条 v12</span>
+        </div>
+
+        <div class="topbar-actions">
+          <span class="save-state" id="save-state">
+            <span class="save-dot"></span>
+            <span>本地已保存</span>
+          </span>
+          <button class="btn btn-quiet" id="btn-import" type="button">
+            <svg viewBox="0 0 20 20" aria-hidden="true">
+              <path d="M10 2v9m0 0 3.5-3.5M10 11 6.5 7.5M3 13v3h14v-3" />
+            </svg>
+            导入
+          </button>
+          <div class="menu-wrap">
+            <button class="btn btn-primary" id="btn-export" type="button">
+              <svg viewBox="0 0 20 20" aria-hidden="true">
+                <path d="M10 13V3m0 0L6.5 6.5M10 3l3.5 3.5M3 12v4h14v-4" />
+              </svg>
+              导出
+              <svg class="chevron" viewBox="0 0 12 12" aria-hidden="true">
+                <path d="m3 4.5 3 3 3-3" />
+              </svg>
+            </button>
+            <div class="dropdown" id="export-menu" hidden>
+              <button type="button" data-export="json">
+                <span class="dropdown-icon">JSON</span>
+                <span>
+                  <strong>可重放场景包</strong>
+                  <small>含完整关系、审查结果与 conform 行</small>
+                </span>
+              </button>
+              <button type="button" data-export="csv">
+                <span class="dropdown-icon">CSV</span>
+                <span>
+                  <strong>Spotting 表</strong>
+                  <small>逐片段时间码，可直接进表格 / DAW</small>
+                </span>
+              </button>
+            </div>
+          </div>
+          <div class="menu-wrap">
+            <button class="btn btn-icon" id="btn-new" type="button" aria-label="新建条目">
+              <svg viewBox="0 0 20 20" aria-hidden="true">
+                <path d="M10 4v12M4 10h12" />
+              </svg>
+            </button>
+            <div class="dropdown dropdown-right" id="new-menu" hidden>
+              <button type="button" data-new="event">
+                <span class="dropdown-icon dropdown-icon-accent">SND</span>
+                <span><strong>新建声音事件</strong><small>绑定动作与切点</small></span>
+              </button>
+              <button type="button" data-new="action">
+                <span class="dropdown-icon">ACT</span>
+                <span><strong>新建画面动作</strong><small>落在指定镜头片段</small></span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main class="workspace">
+        <section class="workbench">
+          <div class="scene-strip">
+            <div class="scene-heading">
+              <span class="eyebrow">CURRENT SEQUENCE</span>
+              <h1><span id="scene-code">S03</span> <span id="scene-name">门廊对峙</span></h1>
+            </div>
+            <div class="scene-metrics" id="scene-metrics"></div>
+            <button class="review-pill" id="review-pill" type="button">
+              <span class="review-pulse"></span>
+              <span id="review-pill-text">3 项需复核</span>
+              <svg viewBox="0 0 12 12" aria-hidden="true"><path d="m4 2 4 4-4 4" /></svg>
+            </button>
+          </div>
+
+          <section class="panel timeline-panel" aria-label="场景时间线">
+            <header class="panel-header timeline-header">
+              <div>
+                <span class="panel-kicker">SEQUENCE TIMELINE</span>
+                <h2>画面 / 声音 / 切点</h2>
+              </div>
+              <div class="transport" aria-label="播放控制">
+                <button class="transport-btn" id="btn-start" type="button" aria-label="跳到开头">
+                  <svg viewBox="0 0 20 20" aria-hidden="true">
+                    <path d="M5 4v12M15 4 7 10l8 6V4Z" />
+                  </svg>
+                </button>
+                <button class="transport-btn" id="btn-back" type="button" aria-label="后退一帧">
+                  <svg viewBox="0 0 20 20" aria-hidden="true">
+                    <path d="m13 4-7 6 7 6V4Z" />
+                  </svg>
+                </button>
+                <button class="play-btn" id="btn-play" type="button" aria-label="播放">
+                  <svg class="play-icon" viewBox="0 0 20 20" aria-hidden="true">
+                    <path d="m7 4 9 6-9 6V4Z" />
+                  </svg>
+                  <svg class="pause-icon" viewBox="0 0 20 20" aria-hidden="true">
+                    <path d="M6 4v12M14 4v12" />
+                  </svg>
+                </button>
+                <button class="transport-btn" id="btn-forward" type="button" aria-label="前进一帧">
+                  <svg viewBox="0 0 20 20" aria-hidden="true">
+                    <path d="m7 4 7 6-7 6V4Z" />
+                  </svg>
+                </button>
+                <span class="time-readout">
+                  <strong id="timecode-readout">00:00:00:00</strong>
+                  <small id="frame-readout">F 000 / 348</small>
+                </span>
+                <button class="transport-btn sound-btn" id="btn-sound" type="button" aria-label="静音" aria-pressed="false">
+                  <svg class="sound-on" viewBox="0 0 20 20" aria-hidden="true">
+                    <path d="M4 8h3l4-3v10l-4-3H4V8Zm9-1c1.5 1.8 1.5 4.2 0 6m2-8c2.7 3 2.7 7 0 10" />
+                  </svg>
+                  <svg class="sound-off" viewBox="0 0 20 20" aria-hidden="true">
+                    <path d="M4 8h3l4-3v10l-4-3H4V8Zm9 0 4 4m0-4-4 4" />
+                  </svg>
+                </button>
+              </div>
+            </header>
+            <div class="timeline-scroll" id="timeline-scroll">
+              <div class="timeline" id="timeline">
+                <div class="timeline-ruler" id="timeline-ruler"></div>
+                <div class="lane clip-lane">
+                  <div class="lane-label">
+                    <span class="lane-index">01</span>
+                    <span>PICTURE</span>
+                  </div>
+                  <div class="lane-track" id="clip-track"></div>
+                </div>
+                <div class="lane action-lane">
+                  <div class="lane-label">
+                    <span class="lane-index">02</span>
+                    <span>ACTIONS</span>
+                  </div>
+                  <div class="lane-track" id="action-track"></div>
+                </div>
+                <div class="lane sound-lane">
+                  <div class="lane-label">
+                    <span class="lane-index">03</span>
+                    <span>SOUND</span>
+                  </div>
+                  <div class="lane-track" id="sound-track"></div>
+                </div>
+                <div class="playhead" id="playhead" aria-hidden="true">
+                  <span class="playhead-handle"></span>
+                </div>
+              </div>
+            </div>
+            <footer class="timeline-footer">
+              <div class="legend" id="legend"></div>
+              <div class="timeline-hint">
+                <span class="hint-key">SPACE</span> 播放
+                <span class="hint-key">← →</span> 逐帧
+                <span class="hint-dot"></span> 点击轨道定位
+              </div>
+            </footer>
+          </section>
+
+          <section class="panel spotting-panel" aria-label="Spotting 表">
+            <header class="panel-header spotting-header">
+              <div>
+                <span class="panel-kicker">REPLAYABLE SPOTTING</span>
+                <h2>Conform 表 <span class="count-badge" id="row-count">12</span></h2>
+              </div>
+              <div class="table-tools">
+                <label class="search-box">
+                  <svg viewBox="0 0 18 18" aria-hidden="true">
+                    <circle cx="8" cy="8" r="5" />
+                    <path d="m12 12 4 4" />
+                  </svg>
+                  <input id="search-input" type="search" placeholder="搜索事件 / 镜头" />
+                </label>
+                <div class="filter-chips" id="filter-chips">
+                  <button type="button" class="is-active" data-filter="all">全部</button>
+                  <button type="button" data-filter="crossing">跨切点</button>
+                  <button type="button" data-filter="review">需复核</button>
+                </div>
+              </div>
+            </header>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>CUE</th>
+                    <th>SHOT</th>
+                    <th>声音事件</th>
+                    <th>IN</th>
+                    <th>OUT</th>
+                    <th>动作关联</th>
+                    <th>状态</th>
+                  </tr>
+                </thead>
+                <tbody id="spotting-body"></tbody>
+              </table>
+            </div>
+            <footer class="table-footer">
+              <span id="table-summary">12 条 conform 行 · 8 个声音事件</span>
+              <span class="table-note">时间码 24 fps · 序列基准</span>
+            </footer>
+          </section>
+        </section>
+
+        <aside class="panel inspector" aria-label="检查器">
+          <div class="inspector-head">
+            <div class="inspector-tabs" id="inspector-tabs" role="tablist">
+              <button type="button" role="tab" data-tab="review" class="is-active">
+                审查 <span id="issue-tab-count">3</span>
+              </button>
+              <button type="button" role="tab" data-tab="matrix">关系</button>
+              <button type="button" role="tab" data-tab="detail">详情</button>
+            </div>
+            <button class="btn-icon-small" id="btn-inspector-close" type="button" aria-label="关闭检查器">
+              <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 4 8 8m0-8-8 8" /></svg>
+            </button>
+          </div>
+          <div class="inspector-body" id="inspector-body"></div>
+        </aside>
+      </main>
+    </div>
+
+    <input id="import-file" type="file" accept=".json,application/json" hidden />
+
+    <div class="modal-backdrop" id="modal-backdrop" hidden>
+      <section class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <header class="modal-header">
+          <div>
+            <span class="panel-kicker" id="modal-kicker">NEW ENTRY</span>
+            <h2 id="modal-title">新建声音事件</h2>
+          </div>
+          <button class="btn-icon-small" id="modal-close" type="button" aria-label="关闭">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 4 8 8m0-8-8 8" /></svg>
+          </button>
+        </header>
+        <div class="modal-body" id="modal-body"></div>
+        <footer class="modal-footer" id="modal-footer"></footer>
+      </section>
+    </div>
+
+    <div class="toast-region" id="toast-region" aria-live="polite"></div>
+    <script type="module" src="js/app.js"></script>
+  </body>
+</html>
