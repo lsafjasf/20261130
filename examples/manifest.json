@@ -1,0 +1,146 @@
+{
+  "frame_rate": "24",
+  "clips": [
+    {
+      "id": "A001C002",
+      "proxy": {
+        "file": "A001C002_proxy.mov",
+        "probe_json": "probes/A001C002_proxy.json",
+        "frame_samples": [
+          "frames/A001C002_proxy_f1.png",
+          "frames/A001C002_proxy_f2.png",
+          "frames/A001C002_proxy_f3.png",
+          "frames/A001C002_proxy_f4.png"
+        ]
+      },
+      "original": {
+        "file": "A001C002_original.mov",
+        "probe_json": "probes/A001C002_original.json",
+        "frame_samples": [
+          "frames/A001C002_original_f1.png",
+          "frames/A001C002_original_f2.png",
+          "frames/A001C002_original_f3.png",
+          "frames/A001C002_original_f4.png"
+        ]
+      },
+      "expected_overlay_color": {
+        "name": "monitor white",
+        "rgb": {
+          "R": 255,
+          "G": 255,
+          "B": 255
+        },
+        "tolerance": 26
+      }
+    },
+    {
+      "id": "A001C003",
+      "proxy": {
+        "file": "A001C003_proxy.mov",
+        "probe_json": "probes/A001C003_proxy.json",
+        "frame_samples": [
+          "frames/A001C003_proxy_f1.png",
+          "frames/A001C003_proxy_f2.png",
+          "frames/A001C003_proxy_f3.png",
+          "frames/A001C003_proxy_f4.png"
+        ]
+      },
+      "original": {
+        "file": "A001C003_original.mov",
+        "probe_json": "probes/A001C003_original.json",
+        "frame_samples": [
+          "frames/A001C003_original_f1.png",
+          "frames/A001C003_original_f2.png",
+          "frames/A001C003_original_f3.png",
+          "frames/A001C003_original_f4.png"
+        ]
+      }
+    },
+    {
+      "id": "A002C001",
+      "proxy": {
+        "file": "A002C001_proxy.mov",
+        "probe_json": "probes/A002C001_proxy.json",
+        "frame_samples": [
+          "frames/A002C001_proxy_f1.png",
+          "frames/A002C001_proxy_f2.png",
+          "frames/A002C001_proxy_f3.png",
+          "frames/A002C001_proxy_f4.png"
+        ]
+      },
+      "original": {
+        "file": "A002C001_original.mov",
+        "probe_json": "probes/A002C001_original.json",
+        "frame_samples": [
+          "frames/A002C001_original_f1.png",
+          "frames/A002C001_original_f2.png",
+          "frames/A002C001_original_f3.png",
+          "frames/A002C001_original_f4.png"
+        ]
+      },
+      "expected_overlay_color": {
+        "name": "monitor white",
+        "rgb": {
+          "R": 255,
+          "G": 255,
+          "B": 255
+        },
+        "tolerance": 26
+      }
+    },
+    {
+      "id": "A002C005",
+      "proxy": {
+        "file": "A002C005_proxy.mov",
+        "probe_json": "probes/A002C005_proxy.json",
+        "frame_samples": [
+          "frames/A002C005_proxy_f1.png",
+          "frames/A002C005_proxy_f2.png",
+          "frames/A002C005_proxy_f3.png",
+          "frames/A002C005_proxy_f4.png"
+        ]
+      },
+      "original": {
+        "file": "A002C005_original.mov",
+        "probe_json": "probes/A002C005_original.json",
+        "frame_samples": [
+          "frames/A002C005_original_f1.png",
+          "frames/A002C005_original_f2.png",
+          "frames/A002C005_original_f3.png",
+          "frames/A002C005_original_f4.png"
+        ]
+      },
+      "expected_overlay_color": {
+        "name": "monitor white",
+        "rgb": {
+          "R": 255,
+          "G": 255,
+          "B": 255
+        },
+        "tolerance": 26
+      }
+    },
+    {
+      "id": "A003C001",
+      "proxy": {
+        "file": "A003C001_proxy.mov",
+        "probe_json": "probes/A003C001_proxy.json",
+        "frame_samples": [
+          "frames/A003C001_proxy_f1.png",
+          "frames/A003C001_proxy_f2.png",
+          "frames/A003C001_proxy_f3.png",
+          "frames/A003C001_proxy_f4.png"
+        ]
+      },
+      "expected_overlay_color": {
+        "name": "monitor white",
+        "rgb": {
+          "R": 255,
+          "G": 255,
+          "B": 255
+        },
+        "tolerance": 26
+      }
+    }
+  ]
+}
