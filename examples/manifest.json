@@ -1,0 +1,58 @@
+{
+  "cdls": [
+    {
+      "id": "S01_CAM_A_010",
+      "name": "Scene 1 / A camera / shot 010",
+      "slope": [1.02, 1.0, 0.98],
+      "offset": [0, 0, 0],
+      "power": [1, 1, 1],
+      "saturation": 1.0,
+      "scopes": [
+        {
+          "scene": "S01",
+          "shot": "010",
+          "sourceId": "CAM_A",
+          "cameraId": "A",
+          "frames": [{"start": 1000, "end": 1050}]
+        }
+      ]
+    },
+    {
+      "id": "S02_CAM_B_020",
+      "name": "Scene 2 / B camera / shot 020",
+      "slope": [0.98, 1.0, 1.03],
+      "offset": [0, 0, 0],
+      "power": [1, 1, 1],
+      "saturation": 1.0,
+      "scopes": [
+        {
+          "scene": "S02",
+          "shot": "020",
+          "sourceId": "CAM_B",
+          "cameraId": "B",
+          "frames": [{"start": 2000, "end": 2080}]
+        }
+      ]
+    }
+  ],
+  "shots": [
+    {
+      "id": "clip_001",
+      "scene": "S01",
+      "shot": "010",
+      "sourceId": "CAM_A",
+      "cameraId": "A",
+      "referenceFrame": 1020,
+      "frames": [{"start": 1000, "end": 1100}]
+    },
+    {
+      "id": "clip_002",
+      "scene": "S02",
+      "shot": "020",
+      "sourceId": "CAM_B",
+      "cameraId": "B",
+      "referenceFrame": 2010,
+      "frames": [{"start": 1980, "end": 2100}]
+    }
+  ]
+}
