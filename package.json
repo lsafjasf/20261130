@@ -1,0 +1,14 @@
+{
+  "name": "audio-follow-video-guard",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Dialogue-aware audio-follow-video switching for a broadcast console",
+  "scripts": {
+    "test": "node --test",
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
