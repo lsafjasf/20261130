@@ -1,0 +1,12 @@
+{
+  "corr_A": 0.975,
+  "corr_B": 0.9923,
+  "solo_assignment_accuracy": 0.9604,
+  "solo_frames_evaluated": 101,
+  "regime_counts": {
+    "silence": 112,
+    "solo_B": 71,
+    "overlap": 161,
+    "solo_A": 30
+  }
+}

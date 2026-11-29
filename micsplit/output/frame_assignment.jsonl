@@ -1,0 +1,374 @@
+{"frame": 0, "t_start": 0.0, "t_end": 0.016, "regime": "silence", "confidence": 0.1, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 1, "t_start": 0.016, "t_end": 0.032, "regime": "silence", "confidence": 0.054, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 2, "t_start": 0.032, "t_end": 0.048, "regime": "silence", "confidence": 0.079, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 3, "t_start": 0.048, "t_end": 0.064, "regime": "silence", "confidence": 0.054, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 4, "t_start": 0.064, "t_end": 0.08, "regime": "silence", "confidence": 0.022, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 5, "t_start": 0.08, "t_end": 0.096, "regime": "silence", "confidence": 0.026, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 6, "t_start": 0.096, "t_end": 0.112, "regime": "silence", "confidence": 0.005, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 7, "t_start": 0.112, "t_end": 0.128, "regime": "silence", "confidence": 0.075, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 8, "t_start": 0.128, "t_end": 0.144, "regime": "silence", "confidence": 0.111, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 9, "t_start": 0.144, "t_end": 0.16, "regime": "silence", "confidence": 0.116, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 10, "t_start": 0.16, "t_end": 0.176, "regime": "silence", "confidence": 0.014, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 11, "t_start": 0.176, "t_end": 0.192, "regime": "silence", "confidence": 0.083, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 12, "t_start": 0.192, "t_end": 0.208, "regime": "silence", "confidence": 0.052, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 13, "t_start": 0.208, "t_end": 0.224, "regime": "silence", "confidence": 0.006, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 14, "t_start": 0.224, "t_end": 0.24, "regime": "silence", "confidence": 0.011, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 15, "t_start": 0.24, "t_end": 0.256, "regime": "solo_B", "confidence": 0.884, "mask_a": 0.0, "mask_b": 1.0, "pairing_bit": 1, "reason": "pilot B only"}
+{"frame": 16, "t_start": 0.256, "t_end": 0.272, "regime": "solo_B", "confidence": 0.959, "mask_a": 0.0, "mask_b": 1.0, "pairing_bit": 1, "reason": "pilot B only"}
+{"frame": 17, "t_start": 0.272, "t_end": 0.288, "regime": "solo_B", "confidence": 0.996, "mask_a": 0.0, "mask_b": 1.0, "pairing_bit": 1, "reason": "pilot B only"}
+{"frame": 18, "t_start": 0.288, "t_end": 0.304, "regime": "solo_B", "confidence": 0.97, "mask_a": 0.0, "mask_b": 1.0, "pairing_bit": 1, "reason": "pilot B only"}
+{"frame": 19, "t_start": 0.304, "t_end": 0.32, "regime": "solo_B", "confidence": 1.0, "mask_a": 0.0, "mask_b": 1.0, "pairing_bit": 1, "reason": "pilot B only"}
+{"frame": 20, "t_start": 0.32, "t_end": 0.336, "regime": "solo_B", "confidence": 0.981, "mask_a": 0.0, "mask_b": 1.0, "pairing_bit": 1, "reason": "pilot B only"}
+{"frame": 21, "t_start": 0.336, "t_end": 0.352, "regime": "solo_B", "confidence": 0.94, "mask_a": 0.0, "mask_b": 1.0, "pairing_bit": 1, "reason": "pilot B only"}
+{"frame": 22, "t_start": 0.352, "t_end": 0.368, "regime": "solo_B", "confidence": 0.956, "mask_a": 0.0, "mask_b": 1.0, "pairing_bit": 1, "reason": "pilot B only"}
+{"frame": 23, "t_start": 0.368, "t_end": 0.384, "regime": "solo_B", "confidence": 0.979, "mask_a": 0.0, "mask_b": 1.0, "pairing_bit": 1, "reason": "pilot B only"}
+{"frame": 24, "t_start": 0.384, "t_end": 0.4, "regime": "solo_B", "confidence": 0.995, "mask_a": 0.0, "mask_b": 1.0, "pairing_bit": 1, "reason": "pilot B only"}
+{"frame": 25, "t_start": 0.4, "t_end": 0.416, "regime": "solo_B", "confidence": 0.931, "mask_a": 0.0, "mask_b": 1.0, "pairing_bit": 1, "reason": "pilot B only"}
+{"frame": 26, "t_start": 0.416, "t_end": 0.432, "regime": "solo_B", "confidence": 0.982, "mask_a": 0.0, "mask_b": 1.0, "pairing_bit": 1, "reason": "pilot B only"}
+{"frame": 27, "t_start": 0.432, "t_end": 0.448, "regime": "solo_B", "confidence": 0.934, "mask_a": 0.0, "mask_b": 1.0, "pairing_bit": 1, "reason": "pilot B only"}
+{"frame": 28, "t_start": 0.448, "t_end": 0.464, "regime": "overlap", "confidence": 0.369, "mask_a": 0.315, "mask_b": 0.685, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 29, "t_start": 0.464, "t_end": 0.48, "regime": "overlap", "confidence": 0.358, "mask_a": 0.321, "mask_b": 0.679, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 30, "t_start": 0.48, "t_end": 0.496, "regime": "overlap", "confidence": 0.362, "mask_a": 0.319, "mask_b": 0.681, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 31, "t_start": 0.496, "t_end": 0.512, "regime": "overlap", "confidence": 0.356, "mask_a": 0.322, "mask_b": 0.678, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 32, "t_start": 0.512, "t_end": 0.528, "regime": "overlap", "confidence": 0.357, "mask_a": 0.321, "mask_b": 0.679, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 33, "t_start": 0.528, "t_end": 0.544, "regime": "overlap", "confidence": 0.36, "mask_a": 0.32, "mask_b": 0.68, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 34, "t_start": 0.544, "t_end": 0.56, "regime": "overlap", "confidence": 0.359, "mask_a": 0.321, "mask_b": 0.679, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 35, "t_start": 0.56, "t_end": 0.576, "regime": "overlap", "confidence": 0.353, "mask_a": 0.323, "mask_b": 0.677, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 36, "t_start": 0.576, "t_end": 0.592, "regime": "overlap", "confidence": 0.348, "mask_a": 0.326, "mask_b": 0.674, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 37, "t_start": 0.592, "t_end": 0.608, "regime": "overlap", "confidence": 0.329, "mask_a": 0.336, "mask_b": 0.664, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 38, "t_start": 0.608, "t_end": 0.624, "regime": "overlap", "confidence": 0.336, "mask_a": 0.332, "mask_b": 0.668, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 39, "t_start": 0.624, "t_end": 0.64, "regime": "overlap", "confidence": 0.331, "mask_a": 0.335, "mask_b": 0.665, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 40, "t_start": 0.64, "t_end": 0.656, "regime": "overlap", "confidence": 0.332, "mask_a": 0.334, "mask_b": 0.666, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 41, "t_start": 0.656, "t_end": 0.672, "regime": "overlap", "confidence": 0.336, "mask_a": 0.332, "mask_b": 0.668, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 42, "t_start": 0.672, "t_end": 0.688, "regime": "overlap", "confidence": 0.338, "mask_a": 0.331, "mask_b": 0.669, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 43, "t_start": 0.688, "t_end": 0.704, "regime": "overlap", "confidence": 0.343, "mask_a": 0.328, "mask_b": 0.672, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 44, "t_start": 0.704, "t_end": 0.72, "regime": "overlap", "confidence": 0.361, "mask_a": 0.319, "mask_b": 0.681, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 45, "t_start": 0.72, "t_end": 0.736, "regime": "overlap", "confidence": 0.35, "mask_a": 0.325, "mask_b": 0.675, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 46, "t_start": 0.736, "t_end": 0.752, "regime": "overlap", "confidence": 0.357, "mask_a": 0.321, "mask_b": 0.679, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 47, "t_start": 0.752, "t_end": 0.768, "regime": "overlap", "confidence": 0.358, "mask_a": 0.321, "mask_b": 0.679, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 48, "t_start": 0.768, "t_end": 0.784, "regime": "overlap", "confidence": 0.363, "mask_a": 0.319, "mask_b": 0.681, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 49, "t_start": 0.784, "t_end": 0.8, "regime": "overlap", "confidence": 0.355, "mask_a": 0.323, "mask_b": 0.677, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 50, "t_start": 0.8, "t_end": 0.816, "regime": "overlap", "confidence": 0.358, "mask_a": 0.321, "mask_b": 0.679, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 51, "t_start": 0.816, "t_end": 0.832, "regime": "overlap", "confidence": 0.362, "mask_a": 0.319, "mask_b": 0.681, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 52, "t_start": 0.832, "t_end": 0.848, "regime": "overlap", "confidence": 0.359, "mask_a": 0.32, "mask_b": 0.68, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 53, "t_start": 0.848, "t_end": 0.864, "regime": "overlap", "confidence": 0.351, "mask_a": 0.325, "mask_b": 0.675, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 54, "t_start": 0.864, "t_end": 0.88, "regime": "overlap", "confidence": 0.345, "mask_a": 0.327, "mask_b": 0.673, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 55, "t_start": 0.88, "t_end": 0.896, "regime": "overlap", "confidence": 0.338, "mask_a": 0.331, "mask_b": 0.669, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 56, "t_start": 0.896, "t_end": 0.912, "regime": "overlap", "confidence": 0.331, "mask_a": 0.335, "mask_b": 0.665, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 57, "t_start": 0.912, "t_end": 0.928, "regime": "overlap", "confidence": 0.332, "mask_a": 0.334, "mask_b": 0.666, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 58, "t_start": 0.928, "t_end": 0.944, "regime": "overlap", "confidence": 0.333, "mask_a": 0.333, "mask_b": 0.667, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 59, "t_start": 0.944, "t_end": 0.96, "regime": "overlap", "confidence": 0.336, "mask_a": 0.332, "mask_b": 0.668, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 60, "t_start": 0.96, "t_end": 0.976, "regime": "overlap", "confidence": 0.338, "mask_a": 0.331, "mask_b": 0.669, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 61, "t_start": 0.976, "t_end": 0.992, "regime": "overlap", "confidence": 0.349, "mask_a": 0.325, "mask_b": 0.675, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 62, "t_start": 0.992, "t_end": 1.008, "regime": "overlap", "confidence": 0.362, "mask_a": 0.319, "mask_b": 0.681, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 63, "t_start": 1.008, "t_end": 1.024, "regime": "overlap", "confidence": 0.355, "mask_a": 0.323, "mask_b": 0.677, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 64, "t_start": 1.024, "t_end": 1.04, "regime": "overlap", "confidence": 0.357, "mask_a": 0.322, "mask_b": 0.678, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 65, "t_start": 1.04, "t_end": 1.056, "regime": "overlap", "confidence": 0.362, "mask_a": 0.319, "mask_b": 0.681, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 66, "t_start": 1.056, "t_end": 1.072, "regime": "overlap", "confidence": 0.356, "mask_a": 0.322, "mask_b": 0.678, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 67, "t_start": 1.072, "t_end": 1.088, "regime": "overlap", "confidence": 0.353, "mask_a": 0.324, "mask_b": 0.676, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 68, "t_start": 1.088, "t_end": 1.104, "regime": "overlap", "confidence": 0.356, "mask_a": 0.322, "mask_b": 0.678, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 69, "t_start": 1.104, "t_end": 1.12, "regime": "overlap", "confidence": 0.36, "mask_a": 0.32, "mask_b": 0.68, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 70, "t_start": 1.12, "t_end": 1.136, "regime": "overlap", "confidence": 0.355, "mask_a": 0.323, "mask_b": 0.677, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 71, "t_start": 1.136, "t_end": 1.152, "regime": "overlap", "confidence": 0.308, "mask_a": 0.346, "mask_b": 0.654, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 72, "t_start": 1.152, "t_end": 1.168, "regime": "solo_A", "confidence": 0.902, "mask_a": 1.0, "mask_b": 0.0, "pairing_bit": 0, "reason": "pilot A only"}
+{"frame": 73, "t_start": 1.168, "t_end": 1.184, "regime": "solo_A", "confidence": 0.884, "mask_a": 1.0, "mask_b": 0.0, "pairing_bit": 0, "reason": "pilot A only"}
+{"frame": 74, "t_start": 1.184, "t_end": 1.2, "regime": "solo_A", "confidence": 0.868, "mask_a": 1.0, "mask_b": 0.0, "pairing_bit": 0, "reason": "pilot A only"}
+{"frame": 75, "t_start": 1.2, "t_end": 1.216, "regime": "solo_A", "confidence": 0.895, "mask_a": 1.0, "mask_b": 0.0, "pairing_bit": 0, "reason": "pilot A only"}
+{"frame": 76, "t_start": 1.216, "t_end": 1.232, "regime": "solo_A", "confidence": 0.919, "mask_a": 1.0, "mask_b": 0.0, "pairing_bit": 0, "reason": "pilot A only"}
+{"frame": 77, "t_start": 1.232, "t_end": 1.248, "regime": "solo_A", "confidence": 0.866, "mask_a": 1.0, "mask_b": 0.0, "pairing_bit": 0, "reason": "pilot A only"}
+{"frame": 78, "t_start": 1.248, "t_end": 1.264, "regime": "solo_A", "confidence": 0.94, "mask_a": 1.0, "mask_b": 0.0, "pairing_bit": 0, "reason": "pilot A only"}
+{"frame": 79, "t_start": 1.264, "t_end": 1.28, "regime": "solo_A", "confidence": 0.933, "mask_a": 1.0, "mask_b": 0.0, "pairing_bit": 0, "reason": "pilot A only"}
+{"frame": 80, "t_start": 1.28, "t_end": 1.296, "regime": "solo_A", "confidence": 0.65, "mask_a": 1.0, "mask_b": 0.0, "pairing_bit": 0, "reason": "pilot A only"}
+{"frame": 81, "t_start": 1.296, "t_end": 1.312, "regime": "solo_A", "confidence": 0.654, "mask_a": 1.0, "mask_b": 0.0, "pairing_bit": 0, "reason": "pilot A only"}
+{"frame": 82, "t_start": 1.312, "t_end": 1.328, "regime": "solo_A", "confidence": 0.628, "mask_a": 1.0, "mask_b": 0.0, "pairing_bit": 0, "reason": "pilot A only"}
+{"frame": 83, "t_start": 1.328, "t_end": 1.344, "regime": "solo_A", "confidence": 0.611, "mask_a": 1.0, "mask_b": 0.0, "pairing_bit": 0, "reason": "pilot A only"}
+{"frame": 84, "t_start": 1.344, "t_end": 1.36, "regime": "solo_A", "confidence": 0.674, "mask_a": 1.0, "mask_b": 0.0, "pairing_bit": 0, "reason": "pilot A only"}
+{"frame": 85, "t_start": 1.36, "t_end": 1.376, "regime": "solo_A", "confidence": 0.582, "mask_a": 1.0, "mask_b": 0.0, "pairing_bit": 0, "reason": "pilot A only"}
+{"frame": 86, "t_start": 1.376, "t_end": 1.392, "regime": "solo_A", "confidence": 0.556, "mask_a": 1.0, "mask_b": 0.0, "pairing_bit": 0, "reason": "pilot A only"}
+{"frame": 87, "t_start": 1.392, "t_end": 1.408, "regime": "overlap", "confidence": 0.467, "mask_a": 0.734, "mask_b": 0.266, "pairing_bit": 0, "reason": "soft mask, no hard pick"}
+{"frame": 88, "t_start": 1.408, "t_end": 1.424, "regime": "silence", "confidence": 0.031, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 89, "t_start": 1.424, "t_end": 1.44, "regime": "silence", "confidence": 0.036, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 90, "t_start": 1.44, "t_end": 1.456, "regime": "silence", "confidence": 0.021, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 91, "t_start": 1.456, "t_end": 1.472, "regime": "silence", "confidence": 0.051, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 92, "t_start": 1.472, "t_end": 1.488, "regime": "overlap", "confidence": 0.05, "mask_a": 0.525, "mask_b": 0.475, "pairing_bit": -1, "reason": "soft mask, no hard pick"}
+{"frame": 93, "t_start": 1.488, "t_end": 1.504, "regime": "silence", "confidence": 0.033, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 94, "t_start": 1.504, "t_end": 1.52, "regime": "silence", "confidence": 0.022, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 95, "t_start": 1.52, "t_end": 1.536, "regime": "silence", "confidence": 0.018, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 96, "t_start": 1.536, "t_end": 1.552, "regime": "silence", "confidence": 0.014, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 97, "t_start": 1.552, "t_end": 1.568, "regime": "silence", "confidence": 0.1, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 98, "t_start": 1.568, "t_end": 1.584, "regime": "silence", "confidence": 0.024, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 99, "t_start": 1.584, "t_end": 1.6, "regime": "silence", "confidence": 0.014, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 100, "t_start": 1.6, "t_end": 1.616, "regime": "silence", "confidence": 0.035, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 101, "t_start": 1.616, "t_end": 1.632, "regime": "silence", "confidence": 0.09, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 102, "t_start": 1.632, "t_end": 1.648, "regime": "silence", "confidence": 0.107, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 103, "t_start": 1.648, "t_end": 1.664, "regime": "silence", "confidence": 0.0, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 104, "t_start": 1.664, "t_end": 1.68, "regime": "silence", "confidence": 0.059, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 105, "t_start": 1.68, "t_end": 1.696, "regime": "silence", "confidence": 0.03, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 106, "t_start": 1.696, "t_end": 1.712, "regime": "silence", "confidence": 0.012, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 107, "t_start": 1.712, "t_end": 1.728, "regime": "silence", "confidence": 0.071, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 108, "t_start": 1.728, "t_end": 1.744, "regime": "silence", "confidence": 0.064, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 109, "t_start": 1.744, "t_end": 1.76, "regime": "solo_B", "confidence": 0.48, "mask_a": 0.0, "mask_b": 1.0, "pairing_bit": 2, "reason": "pilot B only"}
+{"frame": 110, "t_start": 1.76, "t_end": 1.776, "regime": "solo_B", "confidence": 0.973, "mask_a": 0.0, "mask_b": 1.0, "pairing_bit": 1, "reason": "pilot B only"}
+{"frame": 111, "t_start": 1.776, "t_end": 1.792, "regime": "solo_B", "confidence": 0.977, "mask_a": 0.0, "mask_b": 1.0, "pairing_bit": 1, "reason": "pilot B only"}
+{"frame": 112, "t_start": 1.792, "t_end": 1.808, "regime": "solo_B", "confidence": 1.0, "mask_a": 0.0, "mask_b": 1.0, "pairing_bit": 1, "reason": "pilot B only"}
+{"frame": 113, "t_start": 1.808, "t_end": 1.824, "regime": "solo_B", "confidence": 0.973, "mask_a": 0.0, "mask_b": 1.0, "pairing_bit": 1, "reason": "pilot B only"}
+{"frame": 114, "t_start": 1.824, "t_end": 1.84, "regime": "solo_B", "confidence": 1.0, "mask_a": 0.0, "mask_b": 1.0, "pairing_bit": 1, "reason": "pilot B only"}
+{"frame": 115, "t_start": 1.84, "t_end": 1.856, "regime": "solo_B", "confidence": 0.994, "mask_a": 0.0, "mask_b": 1.0, "pairing_bit": 1, "reason": "pilot B only"}
+{"frame": 116, "t_start": 1.856, "t_end": 1.872, "regime": "solo_B", "confidence": 0.986, "mask_a": 0.0, "mask_b": 1.0, "pairing_bit": 1, "reason": "pilot B only"}
+{"frame": 117, "t_start": 1.872, "t_end": 1.888, "regime": "solo_B", "confidence": 0.982, "mask_a": 0.0, "mask_b": 1.0, "pairing_bit": 1, "reason": "pilot B only"}
+{"frame": 118, "t_start": 1.888, "t_end": 1.904, "regime": "solo_B", "confidence": 0.973, "mask_a": 0.0, "mask_b": 1.0, "pairing_bit": 1, "reason": "pilot B only"}
+{"frame": 119, "t_start": 1.904, "t_end": 1.92, "regime": "solo_B", "confidence": 0.957, "mask_a": 0.0, "mask_b": 1.0, "pairing_bit": 1, "reason": "pilot B only"}
+{"frame": 120, "t_start": 1.92, "t_end": 1.936, "regime": "solo_B", "confidence": 0.958, "mask_a": 0.0, "mask_b": 1.0, "pairing_bit": 1, "reason": "pilot B only"}
+{"frame": 121, "t_start": 1.936, "t_end": 1.952, "regime": "solo_B", "confidence": 0.987, "mask_a": 0.0, "mask_b": 1.0, "pairing_bit": 1, "reason": "pilot B only"}
+{"frame": 122, "t_start": 1.952, "t_end": 1.968, "regime": "solo_B", "confidence": 0.963, "mask_a": 0.0, "mask_b": 1.0, "pairing_bit": 1, "reason": "pilot B only"}
+{"frame": 123, "t_start": 1.968, "t_end": 1.984, "regime": "solo_B", "confidence": 0.971, "mask_a": 0.0, "mask_b": 1.0, "pairing_bit": 1, "reason": "pilot B only"}
+{"frame": 124, "t_start": 1.984, "t_end": 2.0, "regime": "overlap", "confidence": 0.331, "mask_a": 0.335, "mask_b": 0.665, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 125, "t_start": 2.0, "t_end": 2.016, "regime": "overlap", "confidence": 0.352, "mask_a": 0.324, "mask_b": 0.676, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 126, "t_start": 2.016, "t_end": 2.032, "regime": "overlap", "confidence": 0.344, "mask_a": 0.328, "mask_b": 0.672, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 127, "t_start": 2.032, "t_end": 2.048, "regime": "overlap", "confidence": 0.331, "mask_a": 0.334, "mask_b": 0.666, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 128, "t_start": 2.048, "t_end": 2.064, "regime": "overlap", "confidence": 0.328, "mask_a": 0.336, "mask_b": 0.664, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 129, "t_start": 2.064, "t_end": 2.08, "regime": "overlap", "confidence": 0.333, "mask_a": 0.334, "mask_b": 0.666, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 130, "t_start": 2.08, "t_end": 2.096, "regime": "overlap", "confidence": 0.335, "mask_a": 0.333, "mask_b": 0.667, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 131, "t_start": 2.096, "t_end": 2.112, "regime": "overlap", "confidence": 0.336, "mask_a": 0.332, "mask_b": 0.668, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 132, "t_start": 2.112, "t_end": 2.128, "regime": "overlap", "confidence": 0.335, "mask_a": 0.332, "mask_b": 0.668, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 133, "t_start": 2.128, "t_end": 2.144, "regime": "overlap", "confidence": 0.378, "mask_a": 0.311, "mask_b": 0.689, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 134, "t_start": 2.144, "t_end": 2.16, "regime": "overlap", "confidence": 0.358, "mask_a": 0.321, "mask_b": 0.679, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 135, "t_start": 2.16, "t_end": 2.176, "regime": "overlap", "confidence": 0.355, "mask_a": 0.323, "mask_b": 0.677, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 136, "t_start": 2.176, "t_end": 2.192, "regime": "overlap", "confidence": 0.36, "mask_a": 0.32, "mask_b": 0.68, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 137, "t_start": 2.192, "t_end": 2.208, "regime": "overlap", "confidence": 0.36, "mask_a": 0.32, "mask_b": 0.68, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 138, "t_start": 2.208, "t_end": 2.224, "regime": "overlap", "confidence": 0.353, "mask_a": 0.324, "mask_b": 0.676, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 139, "t_start": 2.224, "t_end": 2.24, "regime": "overlap", "confidence": 0.355, "mask_a": 0.322, "mask_b": 0.678, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 140, "t_start": 2.24, "t_end": 2.256, "regime": "overlap", "confidence": 0.362, "mask_a": 0.319, "mask_b": 0.681, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 141, "t_start": 2.256, "t_end": 2.272, "regime": "overlap", "confidence": 0.36, "mask_a": 0.32, "mask_b": 0.68, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 142, "t_start": 2.272, "t_end": 2.288, "regime": "overlap", "confidence": 0.357, "mask_a": 0.322, "mask_b": 0.678, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 143, "t_start": 2.288, "t_end": 2.304, "regime": "overlap", "confidence": 0.351, "mask_a": 0.325, "mask_b": 0.675, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 144, "t_start": 2.304, "t_end": 2.32, "regime": "overlap", "confidence": 0.344, "mask_a": 0.328, "mask_b": 0.672, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 145, "t_start": 2.32, "t_end": 2.336, "regime": "overlap", "confidence": 0.334, "mask_a": 0.333, "mask_b": 0.667, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 146, "t_start": 2.336, "t_end": 2.352, "regime": "overlap", "confidence": 0.331, "mask_a": 0.334, "mask_b": 0.666, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 147, "t_start": 2.352, "t_end": 2.368, "regime": "overlap", "confidence": 0.329, "mask_a": 0.335, "mask_b": 0.665, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 148, "t_start": 2.368, "t_end": 2.384, "regime": "overlap", "confidence": 0.334, "mask_a": 0.333, "mask_b": 0.667, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 149, "t_start": 2.384, "t_end": 2.4, "regime": "overlap", "confidence": 0.335, "mask_a": 0.333, "mask_b": 0.667, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 150, "t_start": 2.4, "t_end": 2.416, "regime": "overlap", "confidence": 0.343, "mask_a": 0.329, "mask_b": 0.671, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 151, "t_start": 2.416, "t_end": 2.432, "regime": "overlap", "confidence": 0.358, "mask_a": 0.321, "mask_b": 0.679, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 152, "t_start": 2.432, "t_end": 2.448, "regime": "overlap", "confidence": 0.35, "mask_a": 0.325, "mask_b": 0.675, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 153, "t_start": 2.448, "t_end": 2.464, "regime": "overlap", "confidence": 0.355, "mask_a": 0.323, "mask_b": 0.677, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 154, "t_start": 2.464, "t_end": 2.48, "regime": "overlap", "confidence": 0.36, "mask_a": 0.32, "mask_b": 0.68, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 155, "t_start": 2.48, "t_end": 2.496, "regime": "overlap", "confidence": 0.362, "mask_a": 0.319, "mask_b": 0.681, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 156, "t_start": 2.496, "t_end": 2.512, "regime": "overlap", "confidence": 0.313, "mask_a": 0.343, "mask_b": 0.657, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 157, "t_start": 2.512, "t_end": 2.528, "regime": "solo_A", "confidence": 0.598, "mask_a": 1.0, "mask_b": 0.0, "pairing_bit": 0, "reason": "pilot A only"}
+{"frame": 158, "t_start": 2.528, "t_end": 2.544, "regime": "solo_A", "confidence": 0.551, "mask_a": 1.0, "mask_b": 0.0, "pairing_bit": 0, "reason": "pilot A only"}
+{"frame": 159, "t_start": 2.544, "t_end": 2.56, "regime": "solo_A", "confidence": 0.675, "mask_a": 1.0, "mask_b": 0.0, "pairing_bit": 0, "reason": "pilot A only"}
+{"frame": 160, "t_start": 2.56, "t_end": 2.576, "regime": "solo_A", "confidence": 0.6, "mask_a": 1.0, "mask_b": 0.0, "pairing_bit": 0, "reason": "pilot A only"}
+{"frame": 161, "t_start": 2.576, "t_end": 2.592, "regime": "solo_A", "confidence": 0.946, "mask_a": 1.0, "mask_b": 0.0, "pairing_bit": 0, "reason": "pilot A only"}
+{"frame": 162, "t_start": 2.592, "t_end": 2.608, "regime": "solo_A", "confidence": 0.953, "mask_a": 1.0, "mask_b": 0.0, "pairing_bit": 0, "reason": "pilot A only"}
+{"frame": 163, "t_start": 2.608, "t_end": 2.624, "regime": "solo_A", "confidence": 0.866, "mask_a": 1.0, "mask_b": 0.0, "pairing_bit": 0, "reason": "pilot A only"}
+{"frame": 164, "t_start": 2.624, "t_end": 2.64, "regime": "solo_A", "confidence": 0.884, "mask_a": 1.0, "mask_b": 0.0, "pairing_bit": 0, "reason": "pilot A only"}
+{"frame": 165, "t_start": 2.64, "t_end": 2.656, "regime": "solo_A", "confidence": 0.853, "mask_a": 1.0, "mask_b": 0.0, "pairing_bit": 0, "reason": "pilot A only"}
+{"frame": 166, "t_start": 2.656, "t_end": 2.672, "regime": "solo_A", "confidence": 0.904, "mask_a": 1.0, "mask_b": 0.0, "pairing_bit": 0, "reason": "pilot A only"}
+{"frame": 167, "t_start": 2.672, "t_end": 2.688, "regime": "solo_A", "confidence": 0.904, "mask_a": 1.0, "mask_b": 0.0, "pairing_bit": 0, "reason": "pilot A only"}
+{"frame": 168, "t_start": 2.688, "t_end": 2.704, "regime": "overlap", "confidence": 0.036, "mask_a": 0.518, "mask_b": 0.482, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 169, "t_start": 2.704, "t_end": 2.72, "regime": "silence", "confidence": 0.05, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 170, "t_start": 2.72, "t_end": 2.736, "regime": "silence", "confidence": 0.076, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 171, "t_start": 2.736, "t_end": 2.752, "regime": "silence", "confidence": 0.003, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 172, "t_start": 2.752, "t_end": 2.768, "regime": "silence", "confidence": 0.03, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 173, "t_start": 2.768, "t_end": 2.784, "regime": "silence", "confidence": 0.102, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 174, "t_start": 2.784, "t_end": 2.8, "regime": "silence", "confidence": 0.035, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 175, "t_start": 2.8, "t_end": 2.816, "regime": "silence", "confidence": 0.055, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 176, "t_start": 2.816, "t_end": 2.832, "regime": "silence", "confidence": 0.109, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 177, "t_start": 2.832, "t_end": 2.848, "regime": "silence", "confidence": 0.075, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 178, "t_start": 2.848, "t_end": 2.864, "regime": "silence", "confidence": 0.041, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 179, "t_start": 2.864, "t_end": 2.88, "regime": "silence", "confidence": 0.038, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 180, "t_start": 2.88, "t_end": 2.896, "regime": "silence", "confidence": 0.046, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 181, "t_start": 2.896, "t_end": 2.912, "regime": "silence", "confidence": 0.008, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 182, "t_start": 2.912, "t_end": 2.928, "regime": "silence", "confidence": 0.062, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 183, "t_start": 2.928, "t_end": 2.944, "regime": "silence", "confidence": 0.04, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 184, "t_start": 2.944, "t_end": 2.96, "regime": "silence", "confidence": 0.024, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 185, "t_start": 2.96, "t_end": 2.976, "regime": "silence", "confidence": 0.029, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 186, "t_start": 2.976, "t_end": 2.992, "regime": "silence", "confidence": 0.016, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 187, "t_start": 2.992, "t_end": 3.008, "regime": "silence", "confidence": 0.012, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 188, "t_start": 3.008, "t_end": 3.024, "regime": "silence", "confidence": 0.054, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 189, "t_start": 3.024, "t_end": 3.04, "regime": "silence", "confidence": 0.004, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 190, "t_start": 3.04, "t_end": 3.056, "regime": "silence", "confidence": 0.008, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 191, "t_start": 3.056, "t_end": 3.072, "regime": "silence", "confidence": 0.038, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 192, "t_start": 3.072, "t_end": 3.088, "regime": "silence", "confidence": 0.021, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 193, "t_start": 3.088, "t_end": 3.104, "regime": "silence", "confidence": 0.149, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 194, "t_start": 3.104, "t_end": 3.12, "regime": "silence", "confidence": 0.007, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 195, "t_start": 3.12, "t_end": 3.136, "regime": "solo_B", "confidence": 0.43, "mask_a": 0.0, "mask_b": 1.0, "pairing_bit": 2, "reason": "pilot B only"}
+{"frame": 196, "t_start": 3.136, "t_end": 3.152, "regime": "solo_B", "confidence": 0.943, "mask_a": 0.0, "mask_b": 1.0, "pairing_bit": 1, "reason": "pilot B only"}
+{"frame": 197, "t_start": 3.152, "t_end": 3.168, "regime": "solo_B", "confidence": 0.6, "mask_a": 0.0, "mask_b": 1.0, "pairing_bit": 2, "reason": "pilot B only"}
+{"frame": 198, "t_start": 3.168, "t_end": 3.184, "regime": "solo_B", "confidence": 0.941, "mask_a": 0.0, "mask_b": 1.0, "pairing_bit": 1, "reason": "pilot B only"}
+{"frame": 199, "t_start": 3.184, "t_end": 3.2, "regime": "solo_B", "confidence": 1.0, "mask_a": 0.0, "mask_b": 1.0, "pairing_bit": 1, "reason": "pilot B only"}
+{"frame": 200, "t_start": 3.2, "t_end": 3.216, "regime": "solo_B", "confidence": 0.958, "mask_a": 0.0, "mask_b": 1.0, "pairing_bit": 1, "reason": "pilot B only"}
+{"frame": 201, "t_start": 3.216, "t_end": 3.232, "regime": "solo_B", "confidence": 1.0, "mask_a": 0.0, "mask_b": 1.0, "pairing_bit": 1, "reason": "pilot B only"}
+{"frame": 202, "t_start": 3.232, "t_end": 3.248, "regime": "solo_B", "confidence": 0.936, "mask_a": 0.0, "mask_b": 1.0, "pairing_bit": 1, "reason": "pilot B only"}
+{"frame": 203, "t_start": 3.248, "t_end": 3.264, "regime": "solo_B", "confidence": 0.997, "mask_a": 0.0, "mask_b": 1.0, "pairing_bit": 1, "reason": "pilot B only"}
+{"frame": 204, "t_start": 3.264, "t_end": 3.28, "regime": "solo_B", "confidence": 0.916, "mask_a": 0.0, "mask_b": 1.0, "pairing_bit": 1, "reason": "pilot B only"}
+{"frame": 205, "t_start": 3.28, "t_end": 3.296, "regime": "solo_B", "confidence": 0.537, "mask_a": 0.0, "mask_b": 1.0, "pairing_bit": 2, "reason": "pilot B only"}
+{"frame": 206, "t_start": 3.296, "t_end": 3.312, "regime": "solo_B", "confidence": 0.938, "mask_a": 0.0, "mask_b": 1.0, "pairing_bit": 1, "reason": "pilot B only"}
+{"frame": 207, "t_start": 3.312, "t_end": 3.328, "regime": "solo_B", "confidence": 0.952, "mask_a": 0.0, "mask_b": 1.0, "pairing_bit": 1, "reason": "pilot B only"}
+{"frame": 208, "t_start": 3.328, "t_end": 3.344, "regime": "solo_B", "confidence": 1.0, "mask_a": 0.0, "mask_b": 1.0, "pairing_bit": 1, "reason": "pilot B only"}
+{"frame": 209, "t_start": 3.344, "t_end": 3.36, "regime": "solo_B", "confidence": 1.0, "mask_a": 0.0, "mask_b": 1.0, "pairing_bit": 1, "reason": "pilot B only"}
+{"frame": 210, "t_start": 3.36, "t_end": 3.376, "regime": "solo_B", "confidence": 0.951, "mask_a": 0.0, "mask_b": 1.0, "pairing_bit": 1, "reason": "pilot B only"}
+{"frame": 211, "t_start": 3.376, "t_end": 3.392, "regime": "solo_B", "confidence": 1.0, "mask_a": 0.0, "mask_b": 1.0, "pairing_bit": 1, "reason": "pilot B only"}
+{"frame": 212, "t_start": 3.392, "t_end": 3.408, "regime": "solo_B", "confidence": 0.969, "mask_a": 0.0, "mask_b": 1.0, "pairing_bit": 1, "reason": "pilot B only"}
+{"frame": 213, "t_start": 3.408, "t_end": 3.424, "regime": "solo_B", "confidence": 0.973, "mask_a": 0.0, "mask_b": 1.0, "pairing_bit": 1, "reason": "pilot B only"}
+{"frame": 214, "t_start": 3.424, "t_end": 3.44, "regime": "solo_B", "confidence": 0.939, "mask_a": 0.0, "mask_b": 1.0, "pairing_bit": 1, "reason": "pilot B only"}
+{"frame": 215, "t_start": 3.44, "t_end": 3.456, "regime": "solo_B", "confidence": 0.952, "mask_a": 0.0, "mask_b": 1.0, "pairing_bit": 1, "reason": "pilot B only"}
+{"frame": 216, "t_start": 3.456, "t_end": 3.472, "regime": "solo_B", "confidence": 0.954, "mask_a": 0.0, "mask_b": 1.0, "pairing_bit": 1, "reason": "pilot B only"}
+{"frame": 217, "t_start": 3.472, "t_end": 3.488, "regime": "solo_B", "confidence": 0.995, "mask_a": 0.0, "mask_b": 1.0, "pairing_bit": 1, "reason": "pilot B only"}
+{"frame": 218, "t_start": 3.488, "t_end": 3.504, "regime": "overlap", "confidence": 0.344, "mask_a": 0.328, "mask_b": 0.672, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 219, "t_start": 3.504, "t_end": 3.52, "regime": "overlap", "confidence": 0.335, "mask_a": 0.333, "mask_b": 0.667, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 220, "t_start": 3.52, "t_end": 3.536, "regime": "overlap", "confidence": 0.335, "mask_a": 0.333, "mask_b": 0.667, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 221, "t_start": 3.536, "t_end": 3.552, "regime": "overlap", "confidence": 0.338, "mask_a": 0.331, "mask_b": 0.669, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 222, "t_start": 3.552, "t_end": 3.568, "regime": "overlap", "confidence": 0.349, "mask_a": 0.325, "mask_b": 0.675, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 223, "t_start": 3.568, "t_end": 3.584, "regime": "overlap", "confidence": 0.36, "mask_a": 0.32, "mask_b": 0.68, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 224, "t_start": 3.584, "t_end": 3.6, "regime": "overlap", "confidence": 0.355, "mask_a": 0.322, "mask_b": 0.678, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 225, "t_start": 3.6, "t_end": 3.616, "regime": "overlap", "confidence": 0.358, "mask_a": 0.321, "mask_b": 0.679, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 226, "t_start": 3.616, "t_end": 3.632, "regime": "overlap", "confidence": 0.346, "mask_a": 0.327, "mask_b": 0.673, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 227, "t_start": 3.632, "t_end": 3.648, "regime": "overlap", "confidence": 0.361, "mask_a": 0.319, "mask_b": 0.681, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 228, "t_start": 3.648, "t_end": 3.664, "regime": "overlap", "confidence": 0.357, "mask_a": 0.322, "mask_b": 0.678, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 229, "t_start": 3.664, "t_end": 3.68, "regime": "overlap", "confidence": 0.357, "mask_a": 0.322, "mask_b": 0.678, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 230, "t_start": 3.68, "t_end": 3.696, "regime": "overlap", "confidence": 0.361, "mask_a": 0.319, "mask_b": 0.681, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 231, "t_start": 3.696, "t_end": 3.712, "regime": "overlap", "confidence": 0.355, "mask_a": 0.322, "mask_b": 0.678, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 232, "t_start": 3.712, "t_end": 3.728, "regime": "overlap", "confidence": 0.354, "mask_a": 0.323, "mask_b": 0.677, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 233, "t_start": 3.728, "t_end": 3.744, "regime": "overlap", "confidence": 0.349, "mask_a": 0.326, "mask_b": 0.674, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 234, "t_start": 3.744, "t_end": 3.76, "regime": "overlap", "confidence": 0.337, "mask_a": 0.332, "mask_b": 0.668, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 235, "t_start": 3.76, "t_end": 3.776, "regime": "overlap", "confidence": 0.329, "mask_a": 0.335, "mask_b": 0.665, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 236, "t_start": 3.776, "t_end": 3.792, "regime": "overlap", "confidence": 0.329, "mask_a": 0.336, "mask_b": 0.664, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 237, "t_start": 3.792, "t_end": 3.808, "regime": "overlap", "confidence": 0.332, "mask_a": 0.334, "mask_b": 0.666, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 238, "t_start": 3.808, "t_end": 3.824, "regime": "overlap", "confidence": 0.333, "mask_a": 0.333, "mask_b": 0.667, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 239, "t_start": 3.824, "t_end": 3.84, "regime": "overlap", "confidence": 0.337, "mask_a": 0.332, "mask_b": 0.668, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 240, "t_start": 3.84, "t_end": 3.856, "regime": "overlap", "confidence": 0.349, "mask_a": 0.325, "mask_b": 0.675, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 241, "t_start": 3.856, "t_end": 3.872, "regime": "overlap", "confidence": 0.358, "mask_a": 0.321, "mask_b": 0.679, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 242, "t_start": 3.872, "t_end": 3.888, "regime": "overlap", "confidence": 0.355, "mask_a": 0.323, "mask_b": 0.677, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 243, "t_start": 3.888, "t_end": 3.904, "regime": "overlap", "confidence": 0.36, "mask_a": 0.32, "mask_b": 0.68, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 244, "t_start": 3.904, "t_end": 3.92, "regime": "overlap", "confidence": 0.362, "mask_a": 0.319, "mask_b": 0.681, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 245, "t_start": 3.92, "t_end": 3.936, "regime": "overlap", "confidence": 0.356, "mask_a": 0.322, "mask_b": 0.678, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 246, "t_start": 3.936, "t_end": 3.952, "regime": "overlap", "confidence": 0.357, "mask_a": 0.321, "mask_b": 0.679, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 247, "t_start": 3.952, "t_end": 3.968, "regime": "overlap", "confidence": 0.362, "mask_a": 0.319, "mask_b": 0.681, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 248, "t_start": 3.968, "t_end": 3.984, "regime": "overlap", "confidence": 0.362, "mask_a": 0.319, "mask_b": 0.681, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 249, "t_start": 3.984, "t_end": 4.0, "regime": "overlap", "confidence": 0.356, "mask_a": 0.322, "mask_b": 0.678, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 250, "t_start": 4.0, "t_end": 4.016, "regime": "overlap", "confidence": 0.358, "mask_a": 0.321, "mask_b": 0.679, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 251, "t_start": 4.016, "t_end": 4.032, "regime": "overlap", "confidence": 0.348, "mask_a": 0.326, "mask_b": 0.674, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 252, "t_start": 4.032, "t_end": 4.048, "regime": "overlap", "confidence": 0.337, "mask_a": 0.331, "mask_b": 0.669, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 253, "t_start": 4.048, "t_end": 4.064, "regime": "overlap", "confidence": 0.332, "mask_a": 0.334, "mask_b": 0.666, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 254, "t_start": 4.064, "t_end": 4.08, "regime": "overlap", "confidence": 0.333, "mask_a": 0.333, "mask_b": 0.667, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 255, "t_start": 4.08, "t_end": 4.096, "regime": "overlap", "confidence": 0.334, "mask_a": 0.333, "mask_b": 0.667, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 256, "t_start": 4.096, "t_end": 4.112, "regime": "overlap", "confidence": 0.331, "mask_a": 0.334, "mask_b": 0.666, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 257, "t_start": 4.112, "t_end": 4.128, "regime": "overlap", "confidence": 0.34, "mask_a": 0.33, "mask_b": 0.67, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 258, "t_start": 4.128, "t_end": 4.144, "regime": "overlap", "confidence": 0.348, "mask_a": 0.326, "mask_b": 0.674, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 259, "t_start": 4.144, "t_end": 4.16, "regime": "overlap", "confidence": 0.358, "mask_a": 0.321, "mask_b": 0.679, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 260, "t_start": 4.16, "t_end": 4.176, "regime": "overlap", "confidence": 0.354, "mask_a": 0.323, "mask_b": 0.677, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 261, "t_start": 4.176, "t_end": 4.192, "regime": "overlap", "confidence": 0.361, "mask_a": 0.32, "mask_b": 0.68, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 262, "t_start": 4.192, "t_end": 4.208, "regime": "overlap", "confidence": 0.348, "mask_a": 0.326, "mask_b": 0.674, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 263, "t_start": 4.208, "t_end": 4.224, "regime": "overlap", "confidence": 0.36, "mask_a": 0.32, "mask_b": 0.68, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 264, "t_start": 4.224, "t_end": 4.24, "regime": "overlap", "confidence": 0.311, "mask_a": 0.344, "mask_b": 0.656, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 265, "t_start": 4.24, "t_end": 4.256, "regime": "solo_A", "confidence": 0.658, "mask_a": 1.0, "mask_b": 0.0, "pairing_bit": 0, "reason": "pilot A only"}
+{"frame": 266, "t_start": 4.256, "t_end": 4.272, "regime": "solo_A", "confidence": 0.604, "mask_a": 1.0, "mask_b": 0.0, "pairing_bit": 0, "reason": "pilot A only"}
+{"frame": 267, "t_start": 4.272, "t_end": 4.288, "regime": "solo_A", "confidence": 0.597, "mask_a": 1.0, "mask_b": 0.0, "pairing_bit": 0, "reason": "pilot A only"}
+{"frame": 268, "t_start": 4.288, "t_end": 4.304, "regime": "solo_A", "confidence": 0.912, "mask_a": 1.0, "mask_b": 0.0, "pairing_bit": 0, "reason": "pilot A only"}
+{"frame": 269, "t_start": 4.304, "t_end": 4.32, "regime": "overlap", "confidence": 0.477, "mask_a": 0.739, "mask_b": 0.261, "pairing_bit": 0, "reason": "soft mask, no hard pick"}
+{"frame": 270, "t_start": 4.32, "t_end": 4.336, "regime": "silence", "confidence": 0.006, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 271, "t_start": 4.336, "t_end": 4.352, "regime": "silence", "confidence": 0.039, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 272, "t_start": 4.352, "t_end": 4.368, "regime": "silence", "confidence": 0.068, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 273, "t_start": 4.368, "t_end": 4.384, "regime": "silence", "confidence": 0.025, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 274, "t_start": 4.384, "t_end": 4.4, "regime": "silence", "confidence": 0.006, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 275, "t_start": 4.4, "t_end": 4.416, "regime": "silence", "confidence": 0.051, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 276, "t_start": 4.416, "t_end": 4.432, "regime": "silence", "confidence": 0.012, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 277, "t_start": 4.432, "t_end": 4.448, "regime": "silence", "confidence": 0.053, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 278, "t_start": 4.448, "t_end": 4.464, "regime": "silence", "confidence": 0.058, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 279, "t_start": 4.464, "t_end": 4.48, "regime": "silence", "confidence": 0.011, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 280, "t_start": 4.48, "t_end": 4.496, "regime": "silence", "confidence": 0.014, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 281, "t_start": 4.496, "t_end": 4.512, "regime": "silence", "confidence": 0.023, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 282, "t_start": 4.512, "t_end": 4.528, "regime": "silence", "confidence": 0.127, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 283, "t_start": 4.528, "t_end": 4.544, "regime": "silence", "confidence": 0.009, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 284, "t_start": 4.544, "t_end": 4.56, "regime": "silence", "confidence": 0.034, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 285, "t_start": 4.56, "t_end": 4.576, "regime": "silence", "confidence": 0.038, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 286, "t_start": 4.576, "t_end": 4.592, "regime": "silence", "confidence": 0.066, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 287, "t_start": 4.592, "t_end": 4.608, "regime": "silence", "confidence": 0.09, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 288, "t_start": 4.608, "t_end": 4.624, "regime": "silence", "confidence": 0.009, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 289, "t_start": 4.624, "t_end": 4.64, "regime": "silence", "confidence": 0.054, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 290, "t_start": 4.64, "t_end": 4.656, "regime": "silence", "confidence": 0.079, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 291, "t_start": 4.656, "t_end": 4.672, "regime": "silence", "confidence": 0.055, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 292, "t_start": 4.672, "t_end": 4.688, "regime": "silence", "confidence": 0.083, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 293, "t_start": 4.688, "t_end": 4.704, "regime": "silence", "confidence": 0.0, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 294, "t_start": 4.704, "t_end": 4.72, "regime": "silence", "confidence": 0.052, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 295, "t_start": 4.72, "t_end": 4.736, "regime": "silence", "confidence": 0.017, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 296, "t_start": 4.736, "t_end": 4.752, "regime": "overlap", "confidence": 0.003, "mask_a": 0.498, "mask_b": 0.502, "pairing_bit": -1, "reason": "soft mask, no hard pick"}
+{"frame": 297, "t_start": 4.752, "t_end": 4.768, "regime": "silence", "confidence": 0.069, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 298, "t_start": 4.768, "t_end": 4.784, "regime": "silence", "confidence": 0.093, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 299, "t_start": 4.784, "t_end": 4.8, "regime": "silence", "confidence": 0.045, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 300, "t_start": 4.8, "t_end": 4.816, "regime": "silence", "confidence": 0.018, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 301, "t_start": 4.816, "t_end": 4.832, "regime": "silence", "confidence": 0.108, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 302, "t_start": 4.832, "t_end": 4.848, "regime": "silence", "confidence": 0.051, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 303, "t_start": 4.848, "t_end": 4.864, "regime": "silence", "confidence": 0.037, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 304, "t_start": 4.864, "t_end": 4.88, "regime": "silence", "confidence": 0.108, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 305, "t_start": 4.88, "t_end": 4.896, "regime": "silence", "confidence": 0.004, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 306, "t_start": 4.896, "t_end": 4.912, "regime": "silence", "confidence": 0.045, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 307, "t_start": 4.912, "t_end": 4.928, "regime": "silence", "confidence": 0.139, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 308, "t_start": 4.928, "t_end": 4.944, "regime": "solo_B", "confidence": 0.467, "mask_a": 0.0, "mask_b": 1.0, "pairing_bit": 2, "reason": "pilot B only"}
+{"frame": 309, "t_start": 4.944, "t_end": 4.96, "regime": "solo_B", "confidence": 0.976, "mask_a": 0.0, "mask_b": 1.0, "pairing_bit": 1, "reason": "pilot B only"}
+{"frame": 310, "t_start": 4.96, "t_end": 4.976, "regime": "solo_B", "confidence": 0.967, "mask_a": 0.0, "mask_b": 1.0, "pairing_bit": 1, "reason": "pilot B only"}
+{"frame": 311, "t_start": 4.976, "t_end": 4.992, "regime": "solo_B", "confidence": 0.963, "mask_a": 0.0, "mask_b": 1.0, "pairing_bit": 1, "reason": "pilot B only"}
+{"frame": 312, "t_start": 4.992, "t_end": 5.008, "regime": "solo_B", "confidence": 0.943, "mask_a": 0.0, "mask_b": 1.0, "pairing_bit": 1, "reason": "pilot B only"}
+{"frame": 313, "t_start": 5.008, "t_end": 5.024, "regime": "solo_B", "confidence": 0.959, "mask_a": 0.0, "mask_b": 1.0, "pairing_bit": 1, "reason": "pilot B only"}
+{"frame": 314, "t_start": 5.024, "t_end": 5.04, "regime": "solo_B", "confidence": 0.994, "mask_a": 0.0, "mask_b": 1.0, "pairing_bit": 1, "reason": "pilot B only"}
+{"frame": 315, "t_start": 5.04, "t_end": 5.056, "regime": "solo_B", "confidence": 0.974, "mask_a": 0.0, "mask_b": 1.0, "pairing_bit": 1, "reason": "pilot B only"}
+{"frame": 316, "t_start": 5.056, "t_end": 5.072, "regime": "solo_B", "confidence": 0.891, "mask_a": 0.0, "mask_b": 1.0, "pairing_bit": 1, "reason": "pilot B only"}
+{"frame": 317, "t_start": 5.072, "t_end": 5.088, "regime": "solo_B", "confidence": 0.952, "mask_a": 0.0, "mask_b": 1.0, "pairing_bit": 1, "reason": "pilot B only"}
+{"frame": 318, "t_start": 5.088, "t_end": 5.104, "regime": "solo_B", "confidence": 0.979, "mask_a": 0.0, "mask_b": 1.0, "pairing_bit": 1, "reason": "pilot B only"}
+{"frame": 319, "t_start": 5.104, "t_end": 5.12, "regime": "overlap", "confidence": 0.335, "mask_a": 0.332, "mask_b": 0.668, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 320, "t_start": 5.12, "t_end": 5.136, "regime": "overlap", "confidence": 0.358, "mask_a": 0.321, "mask_b": 0.679, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 321, "t_start": 5.136, "t_end": 5.152, "regime": "overlap", "confidence": 0.355, "mask_a": 0.323, "mask_b": 0.677, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 322, "t_start": 5.152, "t_end": 5.168, "regime": "overlap", "confidence": 0.353, "mask_a": 0.323, "mask_b": 0.677, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 323, "t_start": 5.168, "t_end": 5.184, "regime": "overlap", "confidence": 0.343, "mask_a": 0.328, "mask_b": 0.672, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 324, "t_start": 5.184, "t_end": 5.2, "regime": "overlap", "confidence": 0.331, "mask_a": 0.334, "mask_b": 0.666, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 325, "t_start": 5.2, "t_end": 5.216, "regime": "overlap", "confidence": 0.331, "mask_a": 0.334, "mask_b": 0.666, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 326, "t_start": 5.216, "t_end": 5.232, "regime": "overlap", "confidence": 0.335, "mask_a": 0.332, "mask_b": 0.668, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 327, "t_start": 5.232, "t_end": 5.248, "regime": "overlap", "confidence": 0.335, "mask_a": 0.333, "mask_b": 0.667, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 328, "t_start": 5.248, "t_end": 5.264, "regime": "overlap", "confidence": 0.334, "mask_a": 0.333, "mask_b": 0.667, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 329, "t_start": 5.264, "t_end": 5.28, "regime": "overlap", "confidence": 0.343, "mask_a": 0.328, "mask_b": 0.672, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 330, "t_start": 5.28, "t_end": 5.296, "regime": "overlap", "confidence": 0.358, "mask_a": 0.321, "mask_b": 0.679, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 331, "t_start": 5.296, "t_end": 5.312, "regime": "overlap", "confidence": 0.356, "mask_a": 0.322, "mask_b": 0.678, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 332, "t_start": 5.312, "t_end": 5.328, "regime": "overlap", "confidence": 0.357, "mask_a": 0.322, "mask_b": 0.678, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 333, "t_start": 5.328, "t_end": 5.344, "regime": "overlap", "confidence": 0.361, "mask_a": 0.319, "mask_b": 0.681, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 334, "t_start": 5.344, "t_end": 5.36, "regime": "overlap", "confidence": 0.359, "mask_a": 0.321, "mask_b": 0.679, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 335, "t_start": 5.36, "t_end": 5.376, "regime": "overlap", "confidence": 0.355, "mask_a": 0.323, "mask_b": 0.677, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 336, "t_start": 5.376, "t_end": 5.392, "regime": "overlap", "confidence": 0.359, "mask_a": 0.32, "mask_b": 0.68, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 337, "t_start": 5.392, "t_end": 5.408, "regime": "overlap", "confidence": 0.361, "mask_a": 0.32, "mask_b": 0.68, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 338, "t_start": 5.408, "t_end": 5.424, "regime": "overlap", "confidence": 0.354, "mask_a": 0.323, "mask_b": 0.677, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 339, "t_start": 5.424, "t_end": 5.44, "regime": "overlap", "confidence": 0.356, "mask_a": 0.322, "mask_b": 0.678, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 340, "t_start": 5.44, "t_end": 5.456, "regime": "overlap", "confidence": 0.336, "mask_a": 0.332, "mask_b": 0.668, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 341, "t_start": 5.456, "t_end": 5.472, "regime": "overlap", "confidence": 0.35, "mask_a": 0.325, "mask_b": 0.675, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 342, "t_start": 5.472, "t_end": 5.488, "regime": "overlap", "confidence": 0.327, "mask_a": 0.336, "mask_b": 0.664, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 343, "t_start": 5.488, "t_end": 5.504, "regime": "overlap", "confidence": 0.329, "mask_a": 0.335, "mask_b": 0.665, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 344, "t_start": 5.504, "t_end": 5.52, "regime": "overlap", "confidence": 0.33, "mask_a": 0.335, "mask_b": 0.665, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 345, "t_start": 5.52, "t_end": 5.536, "regime": "overlap", "confidence": 0.333, "mask_a": 0.334, "mask_b": 0.666, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 346, "t_start": 5.536, "t_end": 5.552, "regime": "overlap", "confidence": 0.335, "mask_a": 0.333, "mask_b": 0.667, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 347, "t_start": 5.552, "t_end": 5.568, "regime": "overlap", "confidence": 0.345, "mask_a": 0.328, "mask_b": 0.672, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 348, "t_start": 5.568, "t_end": 5.584, "regime": "overlap", "confidence": 0.357, "mask_a": 0.322, "mask_b": 0.678, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 349, "t_start": 5.584, "t_end": 5.6, "regime": "overlap", "confidence": 0.356, "mask_a": 0.322, "mask_b": 0.678, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 350, "t_start": 5.6, "t_end": 5.616, "regime": "overlap", "confidence": 0.332, "mask_a": 0.334, "mask_b": 0.666, "pairing_bit": 2, "reason": "soft mask, no hard pick"}
+{"frame": 351, "t_start": 5.616, "t_end": 5.632, "regime": "solo_B", "confidence": 0.959, "mask_a": 0.0, "mask_b": 1.0, "pairing_bit": 1, "reason": "pilot B only"}
+{"frame": 352, "t_start": 5.632, "t_end": 5.648, "regime": "solo_B", "confidence": 0.965, "mask_a": 0.0, "mask_b": 1.0, "pairing_bit": 1, "reason": "pilot B only"}
+{"frame": 353, "t_start": 5.648, "t_end": 5.664, "regime": "solo_B", "confidence": 0.986, "mask_a": 0.0, "mask_b": 1.0, "pairing_bit": 1, "reason": "pilot B only"}
+{"frame": 354, "t_start": 5.664, "t_end": 5.68, "regime": "solo_B", "confidence": 0.97, "mask_a": 0.0, "mask_b": 1.0, "pairing_bit": 1, "reason": "pilot B only"}
+{"frame": 355, "t_start": 5.68, "t_end": 5.696, "regime": "solo_B", "confidence": 0.931, "mask_a": 0.0, "mask_b": 1.0, "pairing_bit": 1, "reason": "pilot B only"}
+{"frame": 356, "t_start": 5.696, "t_end": 5.712, "regime": "solo_B", "confidence": 1.0, "mask_a": 0.0, "mask_b": 1.0, "pairing_bit": 1, "reason": "pilot B only"}
+{"frame": 357, "t_start": 5.712, "t_end": 5.728, "regime": "solo_B", "confidence": 0.955, "mask_a": 0.0, "mask_b": 1.0, "pairing_bit": 1, "reason": "pilot B only"}
+{"frame": 358, "t_start": 5.728, "t_end": 5.744, "regime": "solo_B", "confidence": 0.94, "mask_a": 0.0, "mask_b": 1.0, "pairing_bit": 1, "reason": "pilot B only"}
+{"frame": 359, "t_start": 5.744, "t_end": 5.76, "regime": "solo_B", "confidence": 0.896, "mask_a": 0.0, "mask_b": 1.0, "pairing_bit": 1, "reason": "pilot B only"}
+{"frame": 360, "t_start": 5.76, "t_end": 5.776, "regime": "silence", "confidence": 0.068, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 361, "t_start": 5.776, "t_end": 5.792, "regime": "silence", "confidence": 0.03, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 362, "t_start": 5.792, "t_end": 5.808, "regime": "silence", "confidence": 0.002, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 363, "t_start": 5.808, "t_end": 5.824, "regime": "silence", "confidence": 0.051, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 364, "t_start": 5.824, "t_end": 5.84, "regime": "silence", "confidence": 0.085, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 365, "t_start": 5.84, "t_end": 5.856, "regime": "silence", "confidence": 0.052, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 366, "t_start": 5.856, "t_end": 5.872, "regime": "silence", "confidence": 0.02, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 367, "t_start": 5.872, "t_end": 5.888, "regime": "silence", "confidence": 0.037, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 368, "t_start": 5.888, "t_end": 5.904, "regime": "silence", "confidence": 0.085, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 369, "t_start": 5.904, "t_end": 5.92, "regime": "silence", "confidence": 0.054, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 370, "t_start": 5.92, "t_end": 5.936, "regime": "silence", "confidence": 0.0, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 371, "t_start": 5.936, "t_end": 5.952, "regime": "silence", "confidence": 0.127, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 372, "t_start": 5.952, "t_end": 5.968, "regime": "silence", "confidence": 0.059, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
+{"frame": 373, "t_start": 5.968, "t_end": 5.984, "regime": "silence", "confidence": 0.074, "mask_a": 0.0, "mask_b": 0.0, "pairing_bit": -1, "reason": "no pilot and low energy"}
