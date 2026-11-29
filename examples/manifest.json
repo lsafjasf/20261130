@@ -1,0 +1,71 @@
+{
+  "timeline_fps": 24,
+  "shots": [
+    {
+      "id": "SH010_24P",
+      "source": {
+        "file": "plates/SH010_24P.mov",
+        "fps": 24,
+        "start_frame": 1001,
+        "frame_count": 24
+      },
+      "timeline": {
+        "start_frame": 1001,
+        "end_frame": 1024
+      },
+      "speed_curve": [
+        { "frame": 1001, "speed": 1.0 }
+      ],
+      "must_keep": [
+        { "source_frame": 1012, "label": "door slam" }
+      ]
+    },
+    {
+      "id": "SH020_48P",
+      "source": {
+        "file": "plates/SH020_48P.mov",
+        "fps": 48,
+        "start_frame": 2001,
+        "frame_count": 72
+      },
+      "timeline": {
+        "start_frame": 2001,
+        "end_frame": 2048
+      },
+      "speed_curve": [
+        { "frame": 2001, "speed": 1.0 },
+        { "frame": 2025, "speed": 0.5 },
+        { "frame": 2049, "speed": 0.5 }
+      ],
+      "must_keep": [
+        { "source_frame": 2014, "label": "blade contact" },
+        { "source_frame": 2060, "label": "spark peak" }
+      ]
+    },
+    {
+      "id": "SH030_120P",
+      "source": {
+        "file": "plates/SH030_120P.mov",
+        "fps": 120,
+        "start_frame": 3001,
+        "frame_count": 216
+      },
+      "timeline": {
+        "start_frame": 3001,
+        "end_frame": 3072
+      },
+      "speed_curve": [
+        { "frame": 3001, "speed": 0.2 },
+        { "frame": 3025, "speed": 0.2 },
+        { "frame": 3049, "speed": 1.0 },
+        { "frame": 3073, "speed": 1.0 }
+      ],
+      "must_keep": [
+        { "source_frame": 3030, "label": "glass fracture" },
+        { "source_frame": 3080, "label": "shard burst" },
+        { "source_frame": 3097, "label": "ramp landing" },
+        { "source_frame": 3200, "label": "debris settle" }
+      ]
+    }
+  ]
+}

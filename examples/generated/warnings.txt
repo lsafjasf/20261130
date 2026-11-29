@@ -1,0 +1,5 @@
+warning: SOURCE_WINDOW_COLLAPSE: SH020_48P: 24 of 48 timeline frames cover more than one source frame; sampling only at timeline rate is not equivalent
+warning: KEY_ACTION_NOT_ON_TIMELINE: SH020_48P: 1 of 2 must-keep source frames are not selected by any timeline sample; pull them explicitly
+warning: SOURCE_WINDOW_COLLAPSE: SH030_120P: 48 of 72 timeline frames cover more than one source frame; sampling only at timeline rate is not equivalent
+warning: KEY_ACTION_NOT_ON_TIMELINE: SH030_120P: 2 of 4 must-keep source frames are not selected by any timeline sample; pull them explicitly
+warning: KEY_ACTION_MID_FRAME: SH030_120P: 1 must-keep source frames are selected inside their source interval rather than on a timeline boundary; retain the exact source frames
