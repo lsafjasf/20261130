@@ -1,0 +1,5 @@
+[
+  {"time": 30, "label": "sceneA/sceneB"},
+  {"time": 60, "label": "sceneB/sceneC"},
+  {"time": 90, "label": "sceneC/sceneD"}
+]
