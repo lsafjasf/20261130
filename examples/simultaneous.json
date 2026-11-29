@@ -1,0 +1,27 @@
+{
+  "name": "same-frame double trigger",
+  "fps": 25,
+  "program": "cam1",
+  "preview": "cam2",
+  "sources": [
+    {"id": "cam1", "name": "wide"},
+    {"id": "cam2", "name": "close"},
+    {"id": "cam3", "name": "graphics"}
+  ],
+  "default_duration_frames": 8,
+  "frames": [
+    {
+      "buttons": [
+        {
+          "button": "program_transition",
+          "request": {"id": "pgm-1", "kind": "mix", "duration_frames": 8}
+        },
+        {
+          "button": "preview_transition",
+          "request": {"id": "pvw-1", "kind": "mix", "duration_frames": 8}
+        }
+      ]
+    }
+  ],
+  "settle": true
+}
