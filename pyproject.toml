@@ -1,0 +1,32 @@
+[project]
+name = "comp-tool"
+version = "0.1.0"
+description = "Word/breath based punch-in comping with adjustable crossfade boundaries"
+authors = [
+    { name = "lsafjasf", email = "lsafjasf@users.noreply.github.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.0",
+    "soundfile>=0.12",
+]
+
+[project.scripts]
+comp-tool = "comp_tool.cli:main"
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+]
+
+[build-system]
+requires = ["uv_build>=0.13.9,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-root = "src"
+module-name = "comp_tool"
+
+[[tool.uv.index]]
+url = "https://pypi.tuna.tsinghua.edu.cn/simple"
+default = true

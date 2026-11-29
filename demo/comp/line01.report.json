@@ -1,0 +1,307 @@
+{
+  "line_id": "L-20261130-01",
+  "output": "demo/comp/line01.comp.wav",
+  "sample_rate": 48000,
+  "frames": 147120,
+  "duration_seconds": 3.065,
+  "peak_amplitude": 0.71313,
+  "clipped": false,
+  "distinct_word_takes": [
+    "take_a",
+    "take_b",
+    "take_c"
+  ],
+  "segments": [
+    {
+      "segment_id": "b01",
+      "kind": "breath",
+      "label": "breath-1",
+      "take": "take_a",
+      "latency_compensated_seconds": 0.0,
+      "source_range_seconds": [
+        0.0,
+        0.235
+      ],
+      "timeline_range_seconds": [
+        0.0,
+        0.235
+      ],
+      "fade_in_ms": 10.0,
+      "fade_out_ms": 10.0,
+      "fade_curve": "equal_power",
+      "boundary_adjustments": 0,
+      "crossfade_in": null,
+      "note": "head room tone; lowest noise floor"
+    },
+    {
+      "segment_id": "w01",
+      "kind": "word",
+      "label": "word-1",
+      "take": "take_b",
+      "latency_compensated_seconds": 0.015,
+      "source_range_seconds": [
+        0.235,
+        0.585
+      ],
+      "timeline_range_seconds": [
+        0.235,
+        0.585
+      ],
+      "fade_in_ms": 10.0,
+      "fade_out_ms": 10.0,
+      "fade_curve": "equal_power",
+      "boundary_adjustments": 0,
+      "crossfade_in": {
+        "at_seconds": 0.235,
+        "crossfade_ms": 10.0,
+        "from_take": "take_a",
+        "to_take": "take_b",
+        "same_take": false
+      },
+      "note": "onset tightest after 15ms delay comp"
+    },
+    {
+      "segment_id": "b02",
+      "kind": "breath",
+      "label": "breath-2",
+      "take": "take_a",
+      "latency_compensated_seconds": 0.0,
+      "source_range_seconds": [
+        0.585,
+        0.785
+      ],
+      "timeline_range_seconds": [
+        0.585,
+        0.785
+      ],
+      "fade_in_ms": 10.0,
+      "fade_out_ms": 10.0,
+      "fade_curve": "equal_power",
+      "boundary_adjustments": 1,
+      "crossfade_in": {
+        "at_seconds": 0.585,
+        "crossfade_ms": 10.0,
+        "from_take": "take_b",
+        "to_take": "take_a",
+        "same_take": false
+      },
+      "note": "natural inhale, no mic rumble"
+    },
+    {
+      "segment_id": "w02",
+      "kind": "word",
+      "label": "word-2",
+      "take": "take_c",
+      "latency_compensated_seconds": 0.03,
+      "source_range_seconds": [
+        0.785,
+        1.145
+      ],
+      "timeline_range_seconds": [
+        0.785,
+        1.145
+      ],
+      "fade_in_ms": 10.0,
+      "fade_out_ms": 10.0,
+      "fade_curve": "equal_power",
+      "boundary_adjustments": 1,
+      "crossfade_in": {
+        "at_seconds": 0.785,
+        "crossfade_ms": 10.0,
+        "from_take": "take_a",
+        "to_take": "take_c",
+        "same_take": false
+      },
+      "note": "softer dynamic chosen for phrasing"
+    },
+    {
+      "segment_id": "b03",
+      "kind": "breath",
+      "label": "breath-3",
+      "take": "take_b",
+      "latency_compensated_seconds": 0.015,
+      "source_range_seconds": [
+        1.145,
+        1.355021
+      ],
+      "timeline_range_seconds": [
+        1.145,
+        1.355021
+      ],
+      "fade_in_ms": 10.0,
+      "fade_out_ms": 10.0,
+      "fade_curve": "equal_power",
+      "boundary_adjustments": 1,
+      "crossfade_in": {
+        "at_seconds": 1.145,
+        "crossfade_ms": 10.0,
+        "from_take": "take_c",
+        "to_take": "take_b",
+        "same_take": false
+      },
+      "note": "breath length matches phrase pacing"
+    },
+    {
+      "segment_id": "w03",
+      "kind": "word",
+      "label": "word-3",
+      "take": "take_a",
+      "latency_compensated_seconds": 0.0,
+      "source_range_seconds": [
+        1.355021,
+        1.705
+      ],
+      "timeline_range_seconds": [
+        1.355021,
+        1.705
+      ],
+      "fade_in_ms": 10.0,
+      "fade_out_ms": 10.0,
+      "fade_curve": "equal_power",
+      "boundary_adjustments": 1,
+      "crossfade_in": {
+        "at_seconds": 1.355021,
+        "crossfade_ms": 10.0,
+        "from_take": "take_b",
+        "to_take": "take_a",
+        "same_take": false
+      },
+      "note": "take_b word-3 level collapse rejected"
+    },
+    {
+      "segment_id": "b04",
+      "kind": "breath",
+      "label": "breath-4",
+      "take": "take_a",
+      "latency_compensated_seconds": 0.0,
+      "source_range_seconds": [
+        1.705,
+        1.915
+      ],
+      "timeline_range_seconds": [
+        1.705,
+        1.915
+      ],
+      "fade_in_ms": 10.0,
+      "fade_out_ms": 10.0,
+      "fade_curve": "equal_power",
+      "boundary_adjustments": 0,
+      "crossfade_in": {
+        "at_seconds": 1.705,
+        "crossfade_ms": 10.0,
+        "from_take": "take_a",
+        "to_take": "take_a",
+        "same_take": true
+      },
+      "note": "quietest gap, keeps edit point hidden"
+    },
+    {
+      "segment_id": "w04",
+      "kind": "word",
+      "label": "word-4",
+      "take": "take_b",
+      "latency_compensated_seconds": 0.015,
+      "source_range_seconds": [
+        1.915,
+        2.265
+      ],
+      "timeline_range_seconds": [
+        1.915,
+        2.265
+      ],
+      "fade_in_ms": 10.0,
+      "fade_out_ms": 10.0,
+      "fade_curve": "equal_power",
+      "boundary_adjustments": 0,
+      "crossfade_in": {
+        "at_seconds": 1.915,
+        "crossfade_ms": 10.0,
+        "from_take": "take_a",
+        "to_take": "take_b",
+        "same_take": false
+      },
+      "note": "strongest sustained energy"
+    },
+    {
+      "segment_id": "b05",
+      "kind": "breath",
+      "label": "breath-5",
+      "take": "take_c",
+      "latency_compensated_seconds": 0.03,
+      "source_range_seconds": [
+        2.265,
+        2.475
+      ],
+      "timeline_range_seconds": [
+        2.265,
+        2.475
+      ],
+      "fade_in_ms": 10.0,
+      "fade_out_ms": 10.0,
+      "fade_curve": "equal_power",
+      "boundary_adjustments": 0,
+      "crossfade_in": {
+        "at_seconds": 2.265,
+        "crossfade_ms": 10.0,
+        "from_take": "take_b",
+        "to_take": "take_c",
+        "same_take": false
+      },
+      "note": "audible exhale kept for realism"
+    },
+    {
+      "segment_id": "w05",
+      "kind": "word",
+      "label": "word-5",
+      "take": "take_a",
+      "latency_compensated_seconds": 0.0,
+      "source_range_seconds": [
+        2.475,
+        2.825
+      ],
+      "timeline_range_seconds": [
+        2.475,
+        2.825
+      ],
+      "fade_in_ms": 10.0,
+      "fade_out_ms": 10.0,
+      "fade_curve": "equal_power",
+      "boundary_adjustments": 0,
+      "crossfade_in": {
+        "at_seconds": 2.475,
+        "crossfade_ms": 10.0,
+        "from_take": "take_c",
+        "to_take": "take_a",
+        "same_take": false
+      },
+      "note": "take_c word-5 weakness rejected"
+    },
+    {
+      "segment_id": "b06",
+      "kind": "breath",
+      "label": "breath-6",
+      "take": "take_a",
+      "latency_compensated_seconds": 0.0,
+      "source_range_seconds": [
+        2.825,
+        3.065
+      ],
+      "timeline_range_seconds": [
+        2.825,
+        3.065
+      ],
+      "fade_in_ms": 10.0,
+      "fade_out_ms": 10.0,
+      "fade_curve": "equal_power",
+      "boundary_adjustments": 0,
+      "crossfade_in": {
+        "at_seconds": 2.825,
+        "crossfade_ms": 10.0,
+        "from_take": "take_a",
+        "to_take": "take_a",
+        "same_take": true
+      },
+      "note": "tail silence for clean release"
+    }
+  ]
+}
