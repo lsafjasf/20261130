@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "subbus-audit"
+version = "0.1.0"
+description = "Audit 5.1 subbus fold-down to stereo: coefficients, phase, center ratio, routing"
+requires-python = ">=3.9"
+
+[project.scripts]
+subbus-audit = "subbus_audit.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,64 @@
+{
+  "session": "REEL5_FINAL_51_FIXED",
+  "fold_standard": "loro",
+  "peak_ceiling_dbfs": -1.0,
+  "subbuses": [
+    {
+      "name": "DIA",
+      "role": "dialogue",
+      "downmix": {
+        "L": {"to_L": 1.0},
+        "R": {"to_R": 1.0},
+        "C": {"to_L": 0.7071, "to_R": 0.7071},
+        "Ls": {"to_L": 0.7071},
+        "Rs": {"to_R": 0.7071}
+      }
+    },
+    {
+      "name": "MUS",
+      "role": "music",
+      "downmix": {
+        "L": {"to_L": 1.0},
+        "R": {"to_R": 1.0},
+        "C": {"to_L": 0.7071, "to_R": 0.7071},
+        "Ls": {"to_L": 0.7071},
+        "Rs": {"to_R": 0.7071}
+      }
+    },
+    {
+      "name": "FX",
+      "role": "fx",
+      "downmix": {
+        "L": {"to_L": 1.0},
+        "R": {"to_R": 1.0},
+        "C": {"to_L": 0.7071, "to_R": 0.7071},
+        "Ls": {"to_L": 0.7071},
+        "Rs": {"to_R": 0.7071}
+      }
+    },
+    {
+      "name": "BG",
+      "role": "bg",
+      "downmix": {
+        "L": {"to_L": 1.0},
+        "R": {"to_R": 1.0},
+        "C": {"to_L": 0.7071, "to_R": 0.7071},
+        "Ls": {"to_L": 0.7071},
+        "Rs": {"to_R": 0.7071}
+      }
+    }
+  ],
+  "stems": [
+    {"name": "DIA_MAIN", "role": "dialogue", "subbus": "DIA", "channel": "C", "rms_dbfs": -24.0, "peak_dbfs": -13.0},
+    {"name": "DIA_PRELAP", "role": "dialogue", "subbus": "DIA", "channel": "C", "rms_dbfs": -22.0, "peak_dbfs": -16.0},
+    {"name": "DIA_PHONE", "role": "dialogue", "subbus": "DIA", "channel": "C", "rms_dbfs": -23.0, "peak_dbfs": -16.0},
+    {"name": "MUS_SCORE_L", "role": "music", "subbus": "MUS", "channel": "L", "rms_dbfs": -20.0, "peak_dbfs": -15.0},
+    {"name": "MUS_SCORE_R", "role": "music", "subbus": "MUS", "channel": "R", "rms_dbfs": -20.0, "peak_dbfs": -15.0},
+    {"name": "MUS_PAD_LS", "role": "music", "subbus": "MUS", "channel": "Ls", "rms_dbfs": -28.0, "peak_dbfs": -24.0},
+    {"name": "MUS_PAD_RS", "role": "music", "subbus": "MUS", "channel": "Rs", "rms_dbfs": -28.0, "peak_dbfs": -24.0},
+    {"name": "FX_IMPACT_L", "role": "fx", "subbus": "FX", "channel": "L", "rms_dbfs": -22.0, "peak_dbfs": -18.0},
+    {"name": "FX_WHOOSH_LS", "role": "fx", "subbus": "FX", "channel": "Ls", "rms_dbfs": -24.0, "peak_dbfs": -20.0},
+    {"name": "BG_ROOM_LS", "role": "bg", "subbus": "BG", "channel": "Ls", "rms_dbfs": -30.0, "peak_dbfs": -22.0},
+    {"name": "BG_ROOM_RS", "role": "bg", "subbus": "BG", "channel": "Rs", "rms_dbfs": -30.0, "peak_dbfs": -22.0}
+  ]
+}
