@@ -1,0 +1,62 @@
+{
+  "name": "program-monitor-record-cascade",
+  "reference": {
+    "id": "host-48k",
+    "sample_rate": 48000,
+    "ppm": 0
+  },
+  "devices": [
+    {
+      "id": "program-dac",
+      "sample_rate": 48000,
+      "ppm": 17
+    },
+    {
+      "id": "monitor-dac",
+      "sample_rate": 48000,
+      "ppm": -23
+    },
+    {
+      "id": "record-adc",
+      "sample_rate": 48000,
+      "ppm": 6
+    },
+    {
+      "id": "monitor-dac-b",
+      "sample_rate": 48000,
+      "ppm": -9
+    }
+  ],
+  "buses": {
+    "program": "program-dac",
+    "monitor": "monitor-dac",
+    "record": "record-adc"
+  },
+  "buffer_frames": 256,
+  "start_frame": 0,
+  "duration_frames": 14400000,
+  "tolerance_frames": 0.51,
+  "initial_device_frames": {
+    "program": 480000,
+    "monitor": 479962,
+    "record": 480057
+  },
+  "events": [
+    {
+      "at_frame": 4800000,
+      "kind": "pause"
+    },
+    {
+      "at_frame": 4800000,
+      "kind": "resume",
+      "pause_gap_frames": 48000
+    },
+    {
+      "at_frame": 9600000,
+      "kind": "switch",
+      "bus": "monitor",
+      "device": "monitor-dac-b",
+      "anchor_device_frame": 3456789
+    }
+  ]
+}
