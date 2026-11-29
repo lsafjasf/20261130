@@ -1,0 +1,18 @@
+{
+  "weights": {
+    "gray": 3.0,
+    "skin": 0.8,
+    "overlap": 1.0,
+    "smooth2": 4.0,
+    "smooth1": 0.15
+  },
+  "huberDelta": 0.06,
+  "irlsIter": 4,
+  "maxCGIter": 2000,
+  "cgTolerance": 1e-9,
+  "neutralTol": 0.08,
+  "kneeStart": 0.85,
+  "kneeSoftness": 0.25,
+  "lutSize": 65,
+  "keyframeEvery": 12
+}

@@ -1,0 +1,24 @@
+{
+  "cameras": ["cam0", "cam1", "cam2", "cam3"],
+  "frames": [
+    {
+      "time": 0,
+      "path": "cam0/t0000.png",
+      "space": "srgb",
+      "rois": [
+        {"kind": "gray", "anchorId": "card1", "camera": "cam0", "x0": 120, "y0": 80, "x1": 260, "y1": 220},
+        {"kind": "skin", "anchorId": "faceA", "camera": "cam0", "x0": 540, "y0": 200, "x1": 720, "y1": 420},
+        {"kind": "overlap", "anchorId": "edge01", "camera": "cam0", "otherCamera": "cam1", "x0": 1600, "y0": 300, "x1": 1880, "y1": 600}
+      ]
+    },
+    {
+      "time": 0,
+      "path": "cam1/t0000.png",
+      "space": "srgb",
+      "rois": [
+        {"kind": "gray", "anchorId": "card1", "camera": "cam1", "x0": 90, "y0": 70, "x1": 230, "y1": 210},
+        {"kind": "overlap", "anchorId": "edge01", "camera": "cam1", "otherCamera": "cam0", "x0": 40, "y0": 300, "x1": 320, "y1": 600}
+      ]
+    }
+  ]
+}
