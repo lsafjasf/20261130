@@ -1,0 +1,108 @@
+{
+  "version": 1,
+  "fps": 25,
+  "width": 1920,
+  "height": 1080,
+  "clips": [
+    {
+      "id": "drift-01",
+      "start_frame": 0,
+      "end_frame": 120,
+      "safe_area": {
+        "keyframes": [
+          {
+            "frame": 0,
+            "rect": [160, 100, 1600, 880]
+          },
+          {
+            "frame": 119,
+            "rect": [420, 160, 1080, 760]
+          }
+        ]
+      },
+      "layers": [
+        {
+          "id": "title-main",
+          "kind": "title",
+          "text": "The camera keeps moving",
+          "start_frame": 10,
+          "end_frame": 110,
+          "text_bounds": {
+            "keyframes": [
+              {
+                "frame": 10,
+                "rect": [0, 0, 900, 130]
+              },
+              {
+                "frame": 109,
+                "rect": [0, 0, 980, 130]
+              }
+            ]
+          },
+          "transform": {
+            "keyframes": [
+              {
+                "frame": 10,
+                "translate": [280, 650],
+                "anchor": [0, 0],
+                "scale": [1, 1],
+                "rotate_deg": 0
+              },
+              {
+                "frame": 109,
+                "translate": [700, 660],
+                "anchor": [0, 0],
+                "scale": [1, 1],
+                "rotate_deg": -3
+              }
+            ]
+          },
+          "effects": [
+            {
+              "id": "title-shadow",
+              "kind": "drop_shadow",
+              "dynamic": false,
+              "params": {
+                "offset": [4, 6],
+                "blur": 8
+              }
+            }
+          ]
+        },
+        {
+          "id": "subtitle-en",
+          "kind": "subtitle",
+          "text": "The subtitle also drifts out of the safe area",
+          "start_frame": 20,
+          "end_frame": 110,
+          "text_bounds": {
+            "keyframes": [
+              {
+                "frame": 20,
+                "rects": [
+                  [0, 0, 800, 60],
+                  [0, 70, 760, 60]
+                ]
+              }
+            ]
+          },
+          "transform": {
+            "keyframes": [
+              {
+                "frame": 20,
+                "translate": [300, 800],
+                "scale": [1, 1]
+              },
+              {
+                "frame": 109,
+                "translate": [360, 935],
+                "scale": [1.08, 1.08]
+              }
+            ]
+          },
+          "effects": []
+        }
+      ]
+    }
+  ]
+}

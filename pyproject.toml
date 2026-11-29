@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "timeline-conform"
+version = "0.1.0"
+description = "Conform animated safe areas, text bounds, and transforms without flattening them away."
+readme = "README.md"
+requires-python = ">=3.10"
+
+[project.scripts]
+timeline-conform = "timeline_conform.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["timeline_conform*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
