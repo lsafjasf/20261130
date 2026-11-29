@@ -1,0 +1,47 @@
+{
+  "sample_rate": 48000,
+  "migration_ms": 20,
+  "metadata": {
+    "session": "parallel-lookahead-demo"
+  },
+  "chains": {
+    "dry": {
+      "events": [
+        {
+          "at_seconds": 0.0,
+          "declared_samples": 0
+        }
+      ]
+    },
+    "lookahead_a": {
+      "events": [
+        {
+          "at_seconds": 0.0,
+          "declared_samples": 64
+        },
+        {
+          "at_seconds": 2.0,
+          "declared_samples": 128
+        }
+      ]
+    },
+    "lookahead_b": {
+      "events": [
+        {
+          "at_seconds": 0.0,
+          "declared_samples": 192
+        }
+      ]
+    },
+    "ir_measured": {
+      "events": [
+        {
+          "at_seconds": 0.0,
+          "impulse_response": [0, 0, 0, 0, 0, 0, 0, 1],
+          "onset_threshold": 0.05
+        }
+      ]
+    }
+  }
+}
+
