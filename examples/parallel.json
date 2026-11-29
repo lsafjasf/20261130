@@ -1,0 +1,14 @@
+{
+  "nodes": [
+    {"id": "vocal", "kind": "source", "label": "Lead Vocal"},
+    {"id": "vocal-bus", "kind": "bus", "label": "Vocal Bus"},
+    {"id": "compressor", "kind": "compressor", "label": "Parallel Compressor"},
+    {"id": "master", "kind": "output", "label": "Master"}
+  ],
+  "sends": [
+    {"from": "vocal", "to": "vocal-bus"},
+    {"from": "vocal-bus", "to": "compressor"},
+    {"from": "compressor", "to": "master"},
+    {"from": "vocal-bus", "to": "master"}
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "nodes": [
+    {"id": "vocal", "kind": "source"},
+    {"id": "bus", "kind": "bus"},
+    {"id": "compressor", "kind": "compressor"},
+    {"id": "delay", "kind": "effect"},
+    {"id": "master", "kind": "output"}
+  ],
+  "sends": [
+    {"from": "vocal", "to": "bus"},
+    {"from": "bus", "to": "compressor"},
+    {"from": "compressor", "to": "delay"},
+    {"from": "delay", "to": "compressor"},
+    {"from": "bus", "to": "master"}
+  ]
+}
