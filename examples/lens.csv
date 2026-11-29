@@ -1,0 +1,8 @@
+# default_tolerance_mm=0.3
+mark_index,distance_m,label,expected_focal_mm,focal_tolerance_mm
+0,1.0,1m,35.0,0.3
+1,1.5,1.5m,34.6,0.3
+2,2.5,2.5m,34.3,0.3
+3,3.0,3m,34.1,0.3
+4,5.0,5m,33.9,0.3
+5,inf,infinity,33.7,0.3
