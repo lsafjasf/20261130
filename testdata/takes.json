@@ -1,0 +1,9 @@
+[
+  {"id": "sh01-t1", "shot_id": "sh01", "version": 1, "video_hash": "vh-a", "audio_fingerprint": "af-a", "superseded_by": "sh01-t2"},
+  {"id": "sh01-t2", "shot_id": "sh01", "version": 2, "video_hash": "vh-b", "audio_fingerprint": "af-a"},
+  {"id": "sh02-t1", "shot_id": "sh02", "version": 1, "video_hash": "vh-c", "audio_fingerprint": "af-c"},
+  {"id": "sh02-t2", "shot_id": "sh02", "version": 2, "video_hash": "vh-c", "audio_fingerprint": "af-d"},
+  {"id": "sh03-t2", "shot_id": "sh03", "version": 2, "video_hash": "vh-e", "audio_fingerprint": "af-e"},
+  {"id": "sh04-t1", "shot_id": "sh04", "version": 1, "video_hash": "vh-f", "audio_fingerprint": "af-f"},
+  {"id": "sh04-t2", "shot_id": "sh04", "version": 2, "video_hash": "vh-g", "audio_fingerprint": "af-g"}
+]

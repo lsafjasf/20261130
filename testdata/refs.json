@@ -1,0 +1,8 @@
+[
+  {"id": "audio-01", "kind": "audio", "take_id": "sh01-t1"},
+  {"id": "sub-01", "kind": "subtitle", "take_id": "sh01-t1"},
+  {"id": "sub-02", "kind": "subtitle", "take_id": "sh02-t1"},
+  {"id": "audio-02", "kind": "audio", "take_id": "sh02-t1"},
+  {"id": "audio-03", "kind": "audio", "take_id": "sh03-t1"},
+  {"id": "audio-04", "kind": "audio", "take_id": "sh04-t1"}
+]
