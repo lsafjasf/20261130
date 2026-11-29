@@ -1,0 +1,9 @@
+{
+  "timeline_fps": "23.976",
+  "sample_rate": 48000,
+  "stems": [
+    {"name": "DX", "start_tc": "01:00:00:00", "samples": 960960, "channels": 2},
+    {"name": "MX", "start_tc": "01:00:00:00", "samples": 888960, "channels": 2},
+    {"name": "FX", "start_tc": "01:00:00:00", "samples": 960960, "channels": 2}
+  ]
+}

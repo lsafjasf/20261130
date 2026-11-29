@@ -1,0 +1,11 @@
+{
+  "fps": "23.976",
+  "plates": [
+    {"shot": "SH0002", "clip": "A002", "version": "v003",
+     "first_frame_tc": "10:59:59:16", "frame_count": 136,
+     "head_handle": 8, "tail_handle": 8},
+    {"shot": "SH0004", "clip": "A003", "version": "v001",
+     "first_frame_tc": "11:59:59:12", "frame_count": 144,
+     "head_handle": 12, "tail_handle": 12}
+  ]
+}
