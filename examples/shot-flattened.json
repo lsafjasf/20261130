@@ -1,0 +1,402 @@
+{
+  "version": 1,
+  "shot": {
+    "id": "SH010",
+    "start_frame": 1001,
+    "end_frame": 1120,
+    "frame_rate": "24",
+    "width": 3840,
+    "height": 2160
+  },
+  "sources": [
+    {
+      "id": "plate_a",
+      "path": "plates/A001C003.mxf",
+      "kind": "camera_original",
+      "sha256": "1111111111111111111111111111111111111111111111111111111111111111",
+      "frame_count": 120
+    },
+    {
+      "id": "plate_b",
+      "path": "plates/A001C007.mxf",
+      "kind": "camera_original",
+      "sha256": "2222222222222222222222222222222222222222222222222222222222222222",
+      "frame_count": 120
+    },
+    {
+      "id": "sky_clean",
+      "path": "plates/sky_clean_v002.exr",
+      "kind": "cleanplate",
+      "sha256": "3333333333333333333333333333333333333333333333333333333333333333",
+      "frame_count": 120
+    },
+    {
+      "id": "hero_precomp_v003",
+      "path": "renders/hero_precomp_v003.exr",
+      "kind": "pre_render",
+      "sha256": "4444444444444444444444444444444444444444444444444444444444444444",
+      "frame_count": 120,
+      "derived_from": ["plate_a", "plate_b"]
+    },
+    {
+      "id": "flat_v012",
+      "path": "renders/flat_v012.mov",
+      "kind": "flattened_render",
+      "sha256": "5555555555555555555555555555555555555555555555555555555555555555",
+      "frame_count": 120,
+      "derived_from": ["plate_a", "plate_b", "sky_clean", "hero_precomp_v003"]
+    }
+  ],
+  "stages": [
+    {
+      "id": "original",
+      "operation": "import",
+      "tool": "Nuke 15.0",
+      "at": "2026-11-28T09:12:00Z",
+      "layers": [
+        {
+          "id": "bg",
+          "name": "BG",
+          "kind": "plate",
+          "source": "plate_a",
+          "in_frame": 1001,
+          "out_frame": 1120,
+          "masks": [
+            {
+              "id": "bg_window",
+              "kind": "bezier",
+              "points": [[0.05, 0.08], [0.95, 0.08], [0.95, 0.92], [0.05, 0.92]],
+              "feather": 18,
+              "opacity": 1
+            }
+          ],
+          "effects": [
+            {"id": "grade_bg", "type": "grade", "params": {"gain": 1.04, "gamma": 0.98}}
+          ],
+          "blend": "over"
+        },
+        {
+          "id": "hero",
+          "name": "Hero",
+          "kind": "plate",
+          "source": "plate_b",
+          "in_frame": 1001,
+          "out_frame": 1120,
+          "masks": [
+            {
+              "id": "roto_hero",
+              "kind": "bezier",
+              "points": [[0.2, 0.15], [0.55, 0.12], [0.62, 0.82], [0.18, 0.86]],
+              "feather": 6,
+              "opacity": 1,
+              "keyframes": [
+                {"frame": 1001, "points": [[0.2, 0.15], [0.55, 0.12], [0.62, 0.82], [0.18, 0.86]]},
+                {"frame": 1060, "points": [[0.23, 0.14], [0.58, 0.12], [0.64, 0.83], [0.21, 0.87]]}
+              ]
+            },
+            {
+              "id": "holdout_arm",
+              "kind": "bezier",
+              "points": [[0.42, 0.35], [0.7, 0.33], [0.68, 0.58], [0.4, 0.6]],
+              "feather": 4,
+              "opacity": 1
+            }
+          ],
+          "stabilizer": {
+            "enabled": true,
+            "method": "tracker_2d",
+            "smoothness": 0.72,
+            "crop_scale": 1.08,
+            "tracking_data_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "keyframes": [
+              {"frame": 1001, "x": 0, "y": 0},
+              {"frame": 1060, "x": 3.2, "y": -1.4}
+            ]
+          },
+          "effects": [
+            {"id": "keylight_hero", "type": "keylight", "params": {"screen": "green", "balance": 0.42}},
+            {"id": "edge_extend", "type": "edge_extend", "params": {"grow": 2}}
+          ],
+          "transform": {"x": 0, "y": 0, "scale": 1.02, "rotate": 0.3},
+          "blend": "over"
+        },
+        {
+          "id": "sky",
+          "name": "Sky",
+          "kind": "cleanplate",
+          "source": "sky_clean",
+          "in_frame": 1001,
+          "out_frame": 1120,
+          "masks": [
+            {
+              "id": "sky_gradient",
+              "kind": "bezier",
+              "points": [[0, 0], [1, 0], [1, 0.38], [0, 0.42]],
+              "feather": 40,
+              "opacity": 0.85
+            }
+          ],
+          "effects": [
+            {"id": "glow_sky", "type": "glow", "params": {"size": 24, "intensity": 0.3}}
+          ],
+          "blend": "screen"
+        },
+        {
+          "id": "grain",
+          "name": "Grain",
+          "kind": "adjustment",
+          "effects": [
+            {"id": "grain_fine", "type": "grain", "params": {"size": 1.1, "amount": 0.06}}
+          ],
+          "blend": "over"
+        }
+      ],
+      "render": {
+        "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "frame_hashes": ["frame-1001", "frame-1060", "frame-1120"],
+        "width": 3840,
+        "height": 2160,
+        "frame_count": 120
+      },
+      "preserved": {
+        "project": false,
+        "note": "回套时覆盖了原时间线，没有工程快照"
+      }
+    },
+    {
+      "id": "precomp",
+      "operation": "precomp",
+      "tool": "Nuke 15.0",
+      "at": "2026-11-28T10:05:00Z",
+      "layers": [
+        {
+          "id": "bg",
+          "name": "BG",
+          "kind": "plate",
+          "source": "plate_a",
+          "in_frame": 1001,
+          "out_frame": 1120,
+          "masks": [
+            {
+              "id": "bg_window",
+              "kind": "bezier",
+              "points": [[0.05, 0.08], [0.95, 0.08], [0.95, 0.92], [0.05, 0.92]],
+              "feather": 18,
+              "opacity": 1
+            }
+          ],
+          "effects": [
+            {"id": "grade_bg", "type": "grade", "params": {"gain": 1.04, "gamma": 0.98}}
+          ],
+          "blend": "over"
+        },
+        {
+          "id": "hero",
+          "name": "Hero",
+          "kind": "precomp",
+          "source": "hero_precomp_v003",
+          "in_frame": 1001,
+          "out_frame": 1120,
+          "masks": [
+            {
+              "id": "roto_hero",
+              "kind": "bezier",
+              "points": [[0.2, 0.15], [0.55, 0.12], [0.62, 0.82], [0.18, 0.86]],
+              "feather": 6,
+              "opacity": 1,
+              "keyframes": [
+                {"frame": 1001, "points": [[0.2, 0.15], [0.55, 0.12], [0.62, 0.82], [0.18, 0.86]]},
+                {"frame": 1060, "points": [[0.23, 0.14], [0.58, 0.12], [0.64, 0.83], [0.21, 0.87]]}
+              ]
+            },
+            {
+              "id": "holdout_arm",
+              "kind": "bezier",
+              "points": [[0.42, 0.35], [0.7, 0.33], [0.68, 0.58], [0.4, 0.6]],
+              "feather": 4,
+              "opacity": 1
+            }
+          ],
+          "stabilizer": {
+            "enabled": true,
+            "method": "tracker_2d",
+            "smoothness": 0.72,
+            "crop_scale": 1.08,
+            "tracking_data_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "keyframes": [
+              {"frame": 1001, "x": 0, "y": 0},
+              {"frame": 1060, "x": 3.2, "y": -1.4}
+            ]
+          },
+          "effects": [
+            {"id": "keylight_hero", "type": "keylight", "params": {"screen": "green", "balance": 0.42}},
+            {"id": "edge_extend", "type": "edge_extend", "params": {"grow": 2}}
+          ],
+          "transform": {"x": 0, "y": 0, "scale": 1.02, "rotate": 0.3},
+          "blend": "over"
+        },
+        {
+          "id": "sky",
+          "name": "Sky",
+          "kind": "cleanplate",
+          "source": "sky_clean",
+          "in_frame": 1001,
+          "out_frame": 1120,
+          "masks": [
+            {
+              "id": "sky_gradient",
+              "kind": "bezier",
+              "points": [[0, 0], [1, 0], [1, 0.38], [0, 0.42]],
+              "feather": 40,
+              "opacity": 0.85
+            }
+          ],
+          "effects": [
+            {"id": "glow_sky", "type": "glow", "params": {"size": 24, "intensity": 0.3}}
+          ],
+          "blend": "screen"
+        },
+        {
+          "id": "grain",
+          "name": "Grain",
+          "kind": "adjustment",
+          "effects": [
+            {"id": "grain_fine", "type": "grain", "params": {"size": 1.1, "amount": 0.06}}
+          ],
+          "blend": "over"
+        }
+      ],
+      "render": {
+        "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "frame_hashes": ["frame-1001", "frame-1060", "frame-1120"],
+        "width": 3840,
+        "height": 2160,
+        "frame_count": 120
+      },
+      "note": "Hero 已渲染为 pre_render，但该层仍保留 roto 和稳定器参数"
+    },
+    {
+      "id": "flatten",
+      "operation": "flatten",
+      "tool": "Conform tool 2.4",
+      "at": "2026-11-28T11:40:00Z",
+      "layers": [
+        {
+          "id": "flat",
+          "name": "SH010_comp_flat",
+          "kind": "flattened",
+          "source": "flat_v012",
+          "in_frame": 1001,
+          "out_frame": 1120,
+          "flattened_from": ["bg", "hero", "sky", "grain"],
+          "note": "四层被烘成单个中间渲染，蒙版、稳定器和效果参数都没有随层保留"
+        }
+      ],
+      "render": {
+        "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "frame_hashes": ["frame-1001", "frame-1060", "frame-1120"],
+        "width": 3840,
+        "height": 2160,
+        "frame_count": 120
+      },
+      "preserved": {
+        "project": false,
+        "note": "Flatten 后没有保留 precomp 工程"
+      }
+    },
+    {
+      "id": "export",
+      "operation": "export",
+      "tool": "Conform tool 2.4",
+      "at": "2026-11-28T12:10:00Z",
+      "layers": [
+        {
+          "id": "flat",
+          "name": "SH010_comp_flat",
+          "kind": "flattened",
+          "source": "flat_v012",
+          "in_frame": 1001,
+          "out_frame": 1120,
+          "flattened_from": ["bg", "hero", "sky", "grain"]
+        }
+      ],
+      "render": {
+        "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "frame_hashes": ["frame-1001", "frame-1060", "frame-1120"],
+        "width": 3840,
+        "height": 2160,
+        "frame_count": 120
+      },
+      "note": "仅容器/编码变化，逐帧哈希仍与合并前一致"
+    },
+    {
+      "id": "reimport",
+      "operation": "reimport",
+      "tool": "Editor 2026.1",
+      "at": "2026-11-28T12:25:00Z",
+      "layers": [
+        {
+          "id": "flat",
+          "name": "SH010_comp_flat",
+          "kind": "flattened",
+          "source": "flat_v012",
+          "in_frame": 1001,
+          "out_frame": 1120,
+          "flattened_from": ["bg", "hero", "sky", "grain"]
+        }
+      ],
+      "render": {
+        "sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+        "frame_hashes": ["frame-1001", "frame-1060", "frame-1120"],
+        "width": 3840,
+        "height": 2160,
+        "frame_count": 120
+      },
+      "note": "回套只拿到压平后的 flat_v012，时间线上的蒙版和稳定器已不可见"
+    }
+  ],
+  "archives": [
+    {
+      "id": "hero_roto_v006",
+      "kind": "roto_export",
+      "stage": "precomp",
+      "path": "sidecars/hero_roto_v006.json",
+      "sha256": "6666666666666666666666666666666666666666666666666666666666666666",
+      "layers": [
+        {
+          "id": "hero",
+          "masks": [
+            {
+              "id": "roto_hero",
+              "kind": "bezier",
+              "points": [[0.2, 0.15], [0.55, 0.12], [0.62, 0.82], [0.18, 0.86]],
+              "feather": 6,
+              "opacity": 1,
+              "keyframes": [
+                {"frame": 1001, "points": [[0.2, 0.15], [0.55, 0.12], [0.62, 0.82], [0.18, 0.86]]},
+                {"frame": 1060, "points": [[0.23, 0.14], [0.58, 0.12], [0.64, 0.83], [0.21, 0.87]]}
+              ]
+            },
+            {
+              "id": "holdout_arm",
+              "kind": "bezier",
+              "points": [[0.42, 0.35], [0.7, 0.33], [0.68, 0.58], [0.4, 0.6]],
+              "feather": 4,
+              "opacity": 1
+            }
+          ]
+        }
+      ],
+      "note": "只包含 Hero 的两块 roto，不含 BG/Sky 蒙版或效果参数"
+    },
+    {
+      "id": "hero_track_v003",
+      "kind": "tracking_cache",
+      "stage": "precomp",
+      "path": "sidecars/hero_track_v003.json",
+      "sha256": "7777777777777777777777777777777777777777777777777777777777777777",
+      "captures": ["stabilizer"],
+      "note": "保留 Hero 稳定器的跟踪数据，但没有蒙版或效果参数"
+    }
+  ]
+}
