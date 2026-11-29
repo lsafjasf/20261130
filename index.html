@@ -1,0 +1,441 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="节目回送链路的分阶段延迟测量、个性化返送补偿与漂移失效保护。"
+    />
+    <title>RETURN PATH · 返送时序校准台</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="ambient ambient-a" aria-hidden="true"></div>
+    <div class="ambient ambient-b" aria-hidden="true"></div>
+
+    <div class="app-shell">
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <div class="brand-copy">
+            <strong>RETURN PATH</strong>
+            <span>STUDIO TIMING SYSTEM</span>
+          </div>
+        </div>
+
+        <div class="breadcrumb" aria-label="当前位置">
+          <span>直播中心</span>
+          <i>/</i>
+          <span>演播室 A</span>
+          <i>/</i>
+          <strong>返送校准</strong>
+        </div>
+
+        <div class="top-meta">
+          <div class="clock-block">
+            <span class="clock" id="masterClock">00:00:00:00</span>
+            <span class="clock-label">MASTER TC</span>
+          </div>
+          <div class="master-lock">
+            <span class="status-dot"></span>
+            CLOCK LOCK
+          </div>
+          <div class="on-air"><span></span>ON AIR</div>
+        </div>
+      </header>
+
+      <main class="workspace">
+        <aside class="control-rail">
+          <div class="rail-heading">
+            <div class="eyebrow"><span>SESSION</span> 04-0040</div>
+            <h1>返送时序<br /><em>校准台</em></h1>
+            <p>
+              测量采集、压缩、传输与监看各段延迟，为每位主持人建立可失效的返送时间补偿。
+            </p>
+          </div>
+
+          <button class="measure-button" id="measureButton" type="button">
+            <span class="measure-icon" aria-hidden="true">
+              <i></i><i></i><i></i>
+            </span>
+            <span class="measure-copy">
+              <strong id="measureLabel">重新测量链路</strong>
+              <small id="measureHint">7 段 · 8 次探测 · 约 6 秒</small>
+            </span>
+            <span class="button-arrow" aria-hidden="true">↗</span>
+          </button>
+
+          <div class="sequence" aria-label="测量流程">
+            <div class="sequence-line"></div>
+            <div class="sequence-step is-done">
+              <span>01</span>
+              <div><strong>注入时间戳探针</strong><small>采集端 · 48 kHz</small></div>
+            </div>
+            <div class="sequence-step is-done">
+              <span>02</span>
+              <div><strong>分段回收与归并</strong><small>取中位数 · 剔除异常值</small></div>
+            </div>
+            <div class="sequence-step is-active">
+              <span>03</span>
+              <div><strong>签发个人补偿</strong><small>绑定主持人 · 漂移即失效</small></div>
+            </div>
+          </div>
+
+          <section class="host-picker" aria-labelledby="hostTitle">
+            <div class="section-label">
+              <span id="hostTitle">返送对象</span>
+              <small>3 HOSTS</small>
+            </div>
+            <div class="host-list" id="hostList"></div>
+          </section>
+
+          <section class="calibration-summary" aria-labelledby="summaryTitle">
+            <div class="section-label">
+              <span id="summaryTitle">本次校准</span>
+              <small id="summaryRun">RUN 04-0040</small>
+            </div>
+            <div class="summary-stats">
+              <div>
+                <span>有效采样</span>
+                <strong id="summarySamples">64</strong>
+              </div>
+              <div>
+                <span>合成不确定度</span>
+                <strong id="summarySpread">± 26.8</strong>
+              </div>
+            </div>
+            <div class="reaction-head">
+              <span>口令反应分布</span>
+              <strong id="summaryLead">+42 ms · 提前</strong>
+            </div>
+            <div class="reaction-dots" id="reactionDots" aria-hidden="true"></div>
+            <div class="summary-footer">
+              <span>最长阶段</span>
+              <strong id="summaryLongest">DL · 226.0 ms</strong>
+            </div>
+          </section>
+
+          <div class="rail-foot">
+            <span class="shield-icon" aria-hidden="true">◇</span>
+            <p><strong>FAIL-CLOSED</strong> 补偿失效时自动旁路，不保留旧延迟。</p>
+          </div>
+        </aside>
+
+        <section class="dashboard" aria-label="返送链路仪表盘">
+          <div class="invalid-banner" id="invalidBanner" role="alert" hidden>
+            <span class="invalid-mark">!</span>
+            <div>
+              <strong>返送补偿已强制失效</strong>
+              <p id="invalidReason">链路漂移超过门限，输出已旁路。</p>
+            </div>
+            <button type="button" id="bannerRemediate">重新测量</button>
+          </div>
+
+          <section class="hero">
+            <div class="hero-copy">
+              <div class="kicker">
+                <span class="kicker-line"></span>
+                RETURN PATH / STUDIO A
+              </div>
+              <h2>把口令，拉回信号所在的时刻。</h2>
+              <p>
+                从采集到监看逐段测量，给每位主持人签发属于自己的返送延迟。
+              </p>
+            </div>
+            <div class="lock-card" id="lockCard">
+              <span class="lock-eyebrow">COMPENSATION STATE</span>
+              <div class="lock-state">
+                <span class="lock-glyph" id="lockGlyph" aria-hidden="true">⌁</span>
+                <strong id="lockTitle">已锁定</strong>
+                <span class="lock-code" id="lockCode">LOCKED · 01</span>
+              </div>
+              <div class="lock-meter"><i id="lockMeter"></i></div>
+              <small id="lockSub">基线稳定 · 自动漂移监测中</small>
+            </div>
+          </section>
+
+          <section class="metrics" aria-label="关键指标">
+            <article class="metric metric-primary">
+              <div class="metric-head">
+                <span>采集 → 监看</span>
+                <small>PATH TOTAL</small>
+              </div>
+              <div class="metric-value">
+                <strong id="totalDelay">816</strong><span>ms</span>
+              </div>
+              <div class="metric-foot">
+                <span class="trend neutral" id="totalSpread">σ 18.7 ms</span>
+                <span>7 STAGES</span>
+              </div>
+            </article>
+
+            <article class="metric">
+              <div class="metric-head">
+                <span>个人提前量</span>
+                <small>HOST LEAD</small>
+              </div>
+              <div class="metric-value metric-small">
+                <strong id="hostLead">+42</strong><span>ms</span>
+              </div>
+              <div class="metric-foot">
+                <span class="host-source" id="hostSource">8 次口令反应</span>
+                <span>EARLY</span>
+              </div>
+            </article>
+
+            <article class="metric">
+              <div class="metric-head">
+                <span>当前漂移</span>
+                <small>DRIFT Δ</small>
+              </div>
+              <div class="metric-value metric-small">
+                <strong id="driftValue">+0.6</strong><span>ms</span>
+              </div>
+              <div class="metric-foot">
+                <span class="trend good" id="driftTrend">IN GUARD</span>
+                <span>限 ±80</span>
+              </div>
+            </article>
+
+            <article class="metric">
+              <div class="metric-head">
+                <span>测量置信</span>
+                <small>CONFIDENCE</small>
+              </div>
+              <div class="metric-value metric-small">
+                <strong id="confidenceValue">96.4</strong><span>%</span>
+              </div>
+              <div class="metric-foot">
+                <span class="trend good" id="sampleValue">64 SAMPLES</span>
+                <span>σ ROBUST</span>
+              </div>
+            </article>
+          </section>
+
+          <section class="stage-panel" aria-labelledby="stageTitle">
+            <div class="panel-heading">
+              <div>
+                <span class="panel-index">01</span>
+                <h3 id="stageTitle">分阶段延迟</h3>
+                <small>CAPTURE → MONITOR</small>
+              </div>
+              <div class="panel-tools">
+                <span class="live-probe"><i></i> LIVE PROBE</span>
+                <button type="button" class="text-button" id="showRaw">原始采样</button>
+              </div>
+            </div>
+
+            <div class="stage-track" id="stageTrack"></div>
+
+            <div class="path-ruler" aria-hidden="true">
+              <span>0</span>
+              <i></i>
+              <i></i>
+              <i></i>
+              <i></i>
+              <i></i>
+              <span id="rulerEnd">816 ms</span>
+            </div>
+
+            <div class="stage-legend">
+              <span><i class="legend-dot legend-high"></i> 高置信</span>
+              <span><i class="legend-dot legend-med"></i> 中置信</span>
+              <span><i class="legend-dot legend-low"></i> 低置信</span>
+              <span class="legend-note">中位数 / 8 次探针</span>
+            </div>
+          </section>
+
+          <div class="lower-grid">
+            <section class="drift-panel" aria-labelledby="driftTitle">
+              <div class="panel-heading compact">
+                <div>
+                  <span class="panel-index">02</span>
+                  <h3 id="driftTitle">链路漂移守卫</h3>
+                  <small>ROLLING TELEMETRY</small>
+                </div>
+                <div class="drift-threshold">
+                  <span>WARN ±40</span>
+                  <span>VOID ±80 ms</span>
+                </div>
+              </div>
+
+              <div class="chart-wrap">
+                <div class="chart-axis">
+                  <span>+80</span><span>0</span><span>−80</span>
+                </div>
+                <svg
+                  class="drift-chart"
+                  id="driftChart"
+                  viewBox="0 0 620 150"
+                  preserveAspectRatio="none"
+                  role="img"
+                  aria-label="链路漂移趋势图"
+                ></svg>
+                <div class="chart-now" id="chartNow">
+                  <span>NOW</span><strong>+0.6</strong>
+                </div>
+              </div>
+
+              <div class="drift-actions">
+                <div class="drift-copy">
+                  <span class="signal-state good" id="guardState"><i></i> 守卫正常</span>
+                  <small id="guardNote">基线 816.0 ms · 最近采样 0.6 ms</small>
+                </div>
+                <button class="ghost-button danger-ghost" id="injectDrift" type="button">
+                  注入 +124 ms 漂移
+                </button>
+              </div>
+            </section>
+
+            <section class="event-panel" aria-labelledby="eventTitle">
+              <div class="panel-heading compact">
+                <div>
+                  <span class="panel-index">03</span>
+                  <h3 id="eventTitle">事件记录</h3>
+                  <small>SESSION LOG</small>
+                </div>
+                <span class="event-count" id="eventCount">04</span>
+              </div>
+              <div class="event-list" id="eventList" aria-live="polite"></div>
+            </section>
+          </div>
+        </section>
+
+        <aside class="compensation-panel" aria-label="个性化返送补偿">
+          <div class="comp-head">
+            <span class="panel-index light">04</span>
+            <div>
+              <span class="comp-eyebrow">PERSONAL RETURN OFFSET</span>
+              <h3>个性化返送补偿</h3>
+            </div>
+            <span class="comp-seal" id="compSeal">SIGNED</span>
+          </div>
+
+          <div class="comp-host">
+            <div class="host-avatar large" id="compAvatar">LC</div>
+            <div>
+              <span class="comp-for">返送对象</span>
+              <strong id="compHostName">林澈</strong>
+              <small id="compHostRole">财经主播 · HOST-01</small>
+            </div>
+            <span class="host-state" id="hostState"><i></i> 在线</span>
+          </div>
+
+          <div class="comp-amount" id="compAmount">
+            <span class="amount-label">建议返送延时</span>
+            <div class="amount-line">
+              <strong id="compValue">858</strong>
+              <span>ms</span>
+            </div>
+            <div class="amount-note">
+              <span class="amount-code" id="compCode">SYNC-858-LC</span>
+              <span id="compStamp">14:32:08 签发</span>
+            </div>
+            <span class="void-stamp" aria-hidden="true">VOID</span>
+          </div>
+
+          <div class="formula">
+            <div class="formula-head">
+              <span>计算依据</span>
+              <small id="formulaPrecision">± 9.4 ms</small>
+            </div>
+            <div class="formula-line">
+              <span>链路路径</span>
+              <strong id="formulaPath">816.0</strong>
+              <small>ms</small>
+              <i>+</i>
+            </div>
+            <div class="formula-line">
+              <span>个人提前量</span>
+              <strong id="formulaLead">+42.0</strong>
+              <small>ms</small>
+              <i>+</i>
+            </div>
+            <div class="formula-line">
+              <span>手动微调</span>
+              <strong id="formulaTrim">0.0</strong>
+              <small>ms</small>
+              <i>=</i>
+            </div>
+            <div class="formula-total">
+              <span>签发值</span>
+              <strong id="formulaTotal">858.0 ms</strong>
+            </div>
+          </div>
+
+          <div class="alignment">
+            <div class="alignment-head">
+              <span>口令 ↔ 返送对齐</span>
+              <strong id="alignmentLabel">+0.0 ms</strong>
+            </div>
+            <div class="alignment-track">
+              <span class="cue-tick"></span>
+              <span class="return-tick" id="returnTick"></span>
+              <i class="alignment-fill" id="alignmentFill"></i>
+              <em class="alignment-gap" id="alignmentGap"></em>
+            </div>
+            <div class="alignment-foot">
+              <span>本地口令</span>
+              <span id="returnFoot">延迟返送</span>
+            </div>
+          </div>
+
+          <div class="apply-block" id="applyBlock">
+            <div>
+              <span class="apply-label">返送延时器</span>
+              <strong id="applyState">READY · 已预置</strong>
+            </div>
+            <button
+              class="switch is-on"
+              id="applySwitch"
+              type="button"
+              role="switch"
+              aria-checked="true"
+              aria-label="应用个性化返送补偿"
+            ><span></span></button>
+          </div>
+
+          <div class="guard-card" id="guardCard">
+            <div class="guard-head">
+              <span><i class="guard-dot"></i> 漂移失效门限</span>
+              <strong id="guardBadge">ARMED</strong>
+            </div>
+            <div class="guard-scale">
+              <span class="guard-safe"></span>
+              <span class="guard-warn"></span>
+              <span class="guard-void"></span>
+              <i id="guardNeedle"></i>
+            </div>
+            <div class="guard-foot">
+              <span>0</span>
+              <span>40</span>
+              <span>80 ms</span>
+            </div>
+            <p id="guardText">漂移越过 ±80 ms 或变化率超过 ±18 ms/s，立即旁路补偿并作废签发。</p>
+          </div>
+
+          <div class="comp-actions">
+            <button class="secondary-button" id="listenButton" type="button">
+              <span aria-hidden="true">◉</span> 试听对齐脉冲
+            </button>
+            <button class="primary-button" id="issueButton" type="button">
+              重签补偿
+            </button>
+          </div>
+
+          <p class="fine-print">
+            补偿按主持人独立签发。链路变化不是自动追平，而是明确作废并要求重新测量。
+          </p>
+        </aside>
+      </main>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
