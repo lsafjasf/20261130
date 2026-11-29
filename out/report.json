@@ -1,0 +1,629 @@
+{
+  "generated_at": "2026-11-29T19:17:21.175216344Z",
+  "time_tolerance_seconds": 240,
+  "summary": {
+    "slate_rows": 9,
+    "sound_records": 8,
+    "camera_clips": 11,
+    "high_confidence": 4,
+    "review": 4,
+    "duplicate_groups": 2,
+    "pickups": 1,
+    "missing_sound": 2,
+    "unmatched_sound": 1,
+    "unmatched_camera": 2
+  },
+  "identities": {
+    "scenes": [
+      {
+        "canonical": "1",
+        "base": "1",
+        "labels": [
+          {
+            "source": "camera",
+            "label": "1"
+          },
+          {
+            "source": "slate",
+            "label": "1"
+          },
+          {
+            "source": "sound",
+            "label": "1"
+          }
+        ],
+        "has_letter_suffix": false
+      },
+      {
+        "canonical": "2",
+        "base": "2",
+        "labels": [
+          {
+            "source": "camera",
+            "label": "2"
+          },
+          {
+            "source": "slate",
+            "label": "2"
+          },
+          {
+            "source": "sound",
+            "label": "2"
+          }
+        ],
+        "has_letter_suffix": false
+      },
+      {
+        "canonical": "3",
+        "base": "3",
+        "labels": [
+          {
+            "source": "camera",
+            "label": "3"
+          },
+          {
+            "source": "slate",
+            "label": "3"
+          },
+          {
+            "source": "sound",
+            "label": "3"
+          }
+        ],
+        "has_letter_suffix": false
+      },
+      {
+        "canonical": "4",
+        "base": "4",
+        "labels": [
+          {
+            "source": "slate",
+            "label": "4"
+          }
+        ],
+        "has_letter_suffix": false
+      },
+      {
+        "canonical": "5",
+        "base": "5",
+        "labels": [
+          {
+            "source": "sound",
+            "label": "5"
+          }
+        ],
+        "has_letter_suffix": false
+      },
+      {
+        "canonical": "9",
+        "base": "9",
+        "labels": [
+          {
+            "source": "camera",
+            "label": "9"
+          }
+        ],
+        "has_letter_suffix": false
+      }
+    ],
+    "takes": [
+      {
+        "scene": "1",
+        "take": 1,
+        "kind": "regular",
+        "slate_ids": [
+          "slate:L2"
+        ],
+        "sound_files": [
+          "SCN1_T01.wav"
+        ]
+      },
+      {
+        "scene": "1",
+        "take": 2,
+        "kind": "regular",
+        "slate_ids": [
+          "slate:L3"
+        ],
+        "sound_files": [
+          "SCN1_T02.wav"
+        ]
+      },
+      {
+        "scene": "1",
+        "take": 3,
+        "kind": "regular",
+        "slate_ids": [
+          "slate:L4"
+        ],
+        "sound_files": [
+          "SCN1_T03.wav"
+        ]
+      },
+      {
+        "scene": "2",
+        "take": 1,
+        "kind": "regular",
+        "slate_ids": [
+          "slate:L5"
+        ],
+        "sound_files": [
+          "SCN2_T01.wav"
+        ]
+      },
+      {
+        "scene": "2",
+        "take": 2,
+        "kind": "regular",
+        "slate_ids": [
+          "slate:L6",
+          "slate:L7"
+        ],
+        "sound_files": [
+          "SCN2_T02.wav",
+          "SCN2_T02_alt.wav"
+        ]
+      },
+      {
+        "scene": "3",
+        "take": 1,
+        "kind": "regular",
+        "slate_ids": [
+          "slate:L8"
+        ],
+        "sound_files": null
+      },
+      {
+        "scene": "3",
+        "take": 2,
+        "kind": "pickup",
+        "slate_ids": [
+          "slate:L9"
+        ],
+        "sound_files": [
+          "SCN3_T02_PU.wav"
+        ]
+      },
+      {
+        "scene": "4",
+        "take": 1,
+        "kind": "regular",
+        "slate_ids": [
+          "slate:L10"
+        ],
+        "sound_files": null
+      },
+      {
+        "scene": "5",
+        "take": 1,
+        "kind": "regular",
+        "slate_ids": null,
+        "sound_files": [
+          "SCN5_T01_WILD.wav"
+        ]
+      }
+    ],
+    "shots": [
+      {
+        "shot": "SH001",
+        "camera": "A",
+        "clips": [
+          "A001_C001.mxf"
+        ],
+        "linked_scene": "1",
+        "linked_take": 1,
+        "has_scene_take_tag": true
+      },
+      {
+        "shot": "SH002",
+        "camera": "A",
+        "clips": [
+          "A001_C002.mxf"
+        ],
+        "linked_scene": "1",
+        "linked_take": 2,
+        "has_scene_take_tag": true
+      },
+      {
+        "shot": "SH003",
+        "camera": "A",
+        "clips": [
+          "A001_C003.mxf",
+          "B001_C001.mxf"
+        ],
+        "linked_scene": "1",
+        "linked_take": 3,
+        "has_scene_take_tag": true
+      },
+      {
+        "shot": "SH004",
+        "camera": "A",
+        "clips": [
+          "A001_C004.mxf"
+        ],
+        "linked_scene": "2",
+        "linked_take": 1,
+        "has_scene_take_tag": true
+      },
+      {
+        "shot": "SH005",
+        "camera": "A",
+        "clips": [
+          "A001_C005.mxf"
+        ],
+        "linked_scene": "2",
+        "linked_take": 2,
+        "has_scene_take_tag": true
+      },
+      {
+        "shot": "SH005B",
+        "camera": "A",
+        "clips": [
+          "A001_C006.mxf"
+        ],
+        "linked_scene": "2",
+        "linked_take": 2,
+        "has_scene_take_tag": true
+      },
+      {
+        "shot": "SH006",
+        "camera": "A",
+        "clips": [
+          "A001_C007.mxf"
+        ],
+        "linked_scene": "3",
+        "linked_take": 1,
+        "has_scene_take_tag": true
+      },
+      {
+        "shot": "SH007",
+        "camera": "A",
+        "clips": [
+          "A001_C008.mxf"
+        ],
+        "linked_scene": "3",
+        "linked_take": 2,
+        "has_scene_take_tag": true
+      },
+      {
+        "shot": "SH008",
+        "camera": "A",
+        "clips": [
+          "A001_C009.mxf"
+        ],
+        "has_scene_take_tag": false
+      },
+      {
+        "shot": "SH009",
+        "camera": "A",
+        "clips": [
+          "A001_C010.mxf"
+        ],
+        "linked_scene": "9",
+        "linked_take": 1,
+        "has_scene_take_tag": true
+      }
+    ]
+  },
+  "alignments": [
+    {
+      "scene": "1",
+      "take": 1,
+      "pickup": false,
+      "slate_ids": [
+        "slate:L2"
+      ],
+      "sound_ids": [
+        "SCN1_T01.wav"
+      ],
+      "shot_ids": [
+        "SH001"
+      ],
+      "clip_ids": [
+        "A001_C001.mxf"
+      ],
+      "confidence": "high",
+      "status": "aligned"
+    },
+    {
+      "scene": "1",
+      "take": 2,
+      "pickup": false,
+      "slate_ids": [
+        "slate:L3"
+      ],
+      "sound_ids": [
+        "SCN1_T02.wav"
+      ],
+      "shot_ids": [
+        "SH002"
+      ],
+      "clip_ids": [
+        "A001_C002.mxf"
+      ],
+      "confidence": "high",
+      "status": "aligned"
+    },
+    {
+      "scene": "1",
+      "take": 3,
+      "pickup": false,
+      "slate_ids": [
+        "slate:L4"
+      ],
+      "sound_ids": [
+        "SCN1_T03.wav"
+      ],
+      "shot_ids": [
+        "SH003"
+      ],
+      "clip_ids": [
+        "A001_C003.mxf",
+        "B001_C001.mxf"
+      ],
+      "confidence": "high",
+      "status": "aligned"
+    },
+    {
+      "scene": "2",
+      "take": 1,
+      "pickup": false,
+      "slate_ids": [
+        "slate:L5"
+      ],
+      "sound_ids": [
+        "SCN2_T01.wav"
+      ],
+      "shot_ids": [
+        "SH004"
+      ],
+      "clip_ids": [
+        "A001_C004.mxf"
+      ],
+      "confidence": "review",
+      "status": "review",
+      "issues": [
+        {
+          "code": "TIME_MISMATCH",
+          "message": "SCN2_T01.wav timestamp is -42m30s away from slate slate:L5 time (outside 4m0s tolerance); code match retained for review"
+        }
+      ]
+    },
+    {
+      "scene": "2",
+      "take": 2,
+      "pickup": false,
+      "slate_ids": [
+        "slate:L6",
+        "slate:L7"
+      ],
+      "sound_ids": [
+        "SCN2_T02.wav",
+        "SCN2_T02_alt.wav"
+      ],
+      "shot_ids": [
+        "SH005",
+        "SH005B"
+      ],
+      "clip_ids": [
+        "A001_C005.mxf",
+        "A001_C006.mxf"
+      ],
+      "confidence": "review",
+      "status": "duplicate",
+      "issues": [
+        {
+          "code": "DUPLICATE_SOUND_TAKE",
+          "message": "2 sound files share the label scene 2 take 2"
+        },
+        {
+          "code": "MULTIPLE_SHOT_IDS",
+          "message": "clips [A001_C005.mxf A001_C006.mxf] resolve to more than one camera shot id"
+        },
+        {
+          "code": "TIME_MISMATCH",
+          "message": "SCN2_T02.wav timestamp is -5m45s away from slate slate:L7 time (outside 4m0s tolerance); code match retained for review"
+        },
+        {
+          "code": "TIME_MISMATCH",
+          "message": "SCN2_T02_alt.wav timestamp is 4m40s away from slate slate:L6 time (outside 4m0s tolerance); code match retained for review"
+        },
+        {
+          "code": "TIME_MISMATCH",
+          "message": "A001_C005.mxf timestamp is -5m40s away from slate slate:L7 time (outside 4m0s tolerance); code match retained for review"
+        },
+        {
+          "code": "TIME_MISMATCH",
+          "message": "A001_C006.mxf timestamp is 6m10s away from slate slate:L6 time (outside 4m0s tolerance); code match retained for review"
+        },
+        {
+          "code": "DUPLICATE_SLATE_TAKE",
+          "message": "scene 2 take 2 appears on 2 continuity rows: slate:L6,slate:L7"
+        }
+      ]
+    },
+    {
+      "scene": "3",
+      "take": 1,
+      "pickup": false,
+      "slate_ids": [
+        "slate:L8"
+      ],
+      "sound_ids": null,
+      "shot_ids": [
+        "SH006"
+      ],
+      "clip_ids": [
+        "A001_C007.mxf"
+      ],
+      "confidence": "review",
+      "status": "missing_sound",
+      "issues": [
+        {
+          "code": "MISSING_SOUND",
+          "message": "no sound file labeled scene 3 take 1"
+        }
+      ]
+    },
+    {
+      "scene": "3",
+      "take": 2,
+      "pickup": true,
+      "slate_ids": [
+        "slate:L9"
+      ],
+      "sound_ids": [
+        "SCN3_T02_PU.wav"
+      ],
+      "shot_ids": [
+        "SH007"
+      ],
+      "clip_ids": [
+        "A001_C008.mxf"
+      ],
+      "confidence": "high",
+      "status": "aligned"
+    },
+    {
+      "scene": "4",
+      "take": 1,
+      "pickup": false,
+      "slate_ids": [
+        "slate:L10"
+      ],
+      "sound_ids": null,
+      "shot_ids": null,
+      "clip_ids": null,
+      "confidence": "review",
+      "status": "missing_sound",
+      "issues": [
+        {
+          "code": "MISSING_SOUND",
+          "message": "no sound file labeled scene 4 take 1"
+        },
+        {
+          "code": "MISSING_CAMERA",
+          "message": "no camera clip linked to scene 4 take 1"
+        }
+      ]
+    }
+  ],
+  "duplicate_takes": [
+    {
+      "source": "slate",
+      "scene": "2",
+      "take": 2,
+      "records": [
+        "slate:L6",
+        "slate:L7"
+      ],
+      "reason": "multiple continuity rows share the same scene/take"
+    },
+    {
+      "source": "sound",
+      "scene": "2",
+      "take": 2,
+      "records": [
+        "SCN2_T02.wav",
+        "SCN2_T02_alt.wav"
+      ],
+      "reason": "multiple sound files carry the same scene/take label"
+    }
+  ],
+  "pickups": [
+    {
+      "kind": "alignment",
+      "alignment_ref": "3/T2",
+      "reason": "continuity row marked pickup/补拍"
+    }
+  ],
+  "missing_sound": [
+    {
+      "scene": "3",
+      "take": 1,
+      "pickup": false,
+      "slate_ids": [
+        "slate:L8"
+      ],
+      "sound_ids": null,
+      "shot_ids": [
+        "SH006"
+      ],
+      "clip_ids": [
+        "A001_C007.mxf"
+      ],
+      "confidence": "review",
+      "status": "missing_sound",
+      "issues": [
+        {
+          "code": "MISSING_SOUND",
+          "message": "no sound file labeled scene 3 take 1"
+        }
+      ]
+    },
+    {
+      "scene": "4",
+      "take": 1,
+      "pickup": false,
+      "slate_ids": [
+        "slate:L10"
+      ],
+      "sound_ids": null,
+      "shot_ids": null,
+      "clip_ids": null,
+      "confidence": "review",
+      "status": "missing_sound",
+      "issues": [
+        {
+          "code": "MISSING_SOUND",
+          "message": "no sound file labeled scene 4 take 1"
+        },
+        {
+          "code": "MISSING_CAMERA",
+          "message": "no camera clip linked to scene 4 take 1"
+        }
+      ]
+    }
+  ],
+  "unmatched_sound": [
+    {
+      "Line": 9,
+      "File": "SCN5_T01_WILD.wav",
+      "RawScene": "",
+      "Scene": "5",
+      "Take": 1,
+      "At": "2026-11-29T14:00:00+08:00",
+      "HasTime": true,
+      "DurationSec": 60,
+      "Pickup": false
+    }
+  ],
+  "unmatched_camera": [
+    {
+      "Line": 11,
+      "Clip": "A001_C009.mxf",
+      "Shot": "SH008",
+      "Camera": "A",
+      "RawScene": "",
+      "Scene": "",
+      "Take": 0,
+      "HasTake": false,
+      "At": "2026-11-29T13:05:00+08:00",
+      "HasTime": true,
+      "Pickup": false
+    },
+    {
+      "Line": 12,
+      "Clip": "A001_C010.mxf",
+      "Shot": "SH009",
+      "Camera": "A",
+      "RawScene": "9",
+      "Scene": "9",
+      "Take": 1,
+      "HasTake": true,
+      "At": "2026-11-29T15:00:00+08:00",
+      "HasTime": true,
+      "Pickup": false
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+Slate/sound/camera alignment report (tolerance 240s)
+generated 2026-11-29 19:17:21
+
+Summary
+  slates=9 sound=8 camera=11
+  high-confidence=4 review=4 duplicate-groups=2
+  pickups=1 missing-sound=2 unmatched-sound=1 unmatched-camera=2
+
+Layer 1 - scene identities
+  1 (base 1): camera=1 | slate=1 | sound=1
+  2 (base 2): camera=2 | slate=2 | sound=2
+  3 (base 3): camera=3 | slate=3 | sound=3
+  4 (base 4): slate=4
+  5 (base 5): sound=5
+  9 (base 9): camera=9
+Layer 2 - take identities
+  scene 1 take 1 [regular]: slate=slate:L2 sound=SCN1_T01.wav
+  scene 1 take 2 [regular]: slate=slate:L3 sound=SCN1_T02.wav
+  scene 1 take 3 [regular]: slate=slate:L4 sound=SCN1_T03.wav
+  scene 2 take 1 [regular]: slate=slate:L5 sound=SCN2_T01.wav
+  scene 2 take 2 [regular]: slate=slate:L6,slate:L7 sound=SCN2_T02.wav,SCN2_T02_alt.wav
+  scene 3 take 1 [regular]: slate=slate:L8 sound=-
+  scene 3 take 2 [pickup]: slate=slate:L9 sound=SCN3_T02_PU.wav
+  scene 4 take 1 [regular]: slate=slate:L10 sound=-
+  scene 5 take 1 [regular]: slate=- sound=SCN5_T01_WILD.wav
+Layer 3 - shot identities
+  SH001 (A): clips=A001_C001.mxf -> scene 1 take 1
+  SH002 (A): clips=A001_C002.mxf -> scene 1 take 2
+  SH003 (A): clips=A001_C003.mxf,B001_C001.mxf -> scene 1 take 3
+  SH004 (A): clips=A001_C004.mxf -> scene 2 take 1
+  SH005 (A): clips=A001_C005.mxf -> scene 2 take 2
+  SH005B (A): clips=A001_C006.mxf -> scene 2 take 2
+  SH006 (A): clips=A001_C007.mxf -> scene 3 take 1
+  SH007 (A): clips=A001_C008.mxf -> scene 3 take 2
+  SH008 (A): clips=A001_C009.mxf untagged
+  SH009 (A): clips=A001_C010.mxf -> scene 9 take 1
+
+Alignments
+  scene 1 take 1 -> high/aligned, sound=SCN1_T01.wav shots=SH001 clips=A001_C001.mxf
+  scene 1 take 2 -> high/aligned, sound=SCN1_T02.wav shots=SH002 clips=A001_C002.mxf
+  scene 1 take 3 -> high/aligned, sound=SCN1_T03.wav shots=SH003 clips=A001_C003.mxf,B001_C001.mxf
+  scene 2 take 1 -> review/review, sound=SCN2_T01.wav shots=SH004 clips=A001_C004.mxf
+    - TIME_MISMATCH: SCN2_T01.wav timestamp is -42m30s away from slate slate:L5 time (outside 4m0s tolerance); code match retained for review
+  scene 2 take 2 -> review/duplicate, sound=SCN2_T02.wav,SCN2_T02_alt.wav shots=SH005,SH005B clips=A001_C005.mxf,A001_C006.mxf
+    - DUPLICATE_SOUND_TAKE: 2 sound files share the label scene 2 take 2
+    - MULTIPLE_SHOT_IDS: clips [A001_C005.mxf A001_C006.mxf] resolve to more than one camera shot id
+    - TIME_MISMATCH: SCN2_T02.wav timestamp is -5m45s away from slate slate:L7 time (outside 4m0s tolerance); code match retained for review
+    - TIME_MISMATCH: SCN2_T02_alt.wav timestamp is 4m40s away from slate slate:L6 time (outside 4m0s tolerance); code match retained for review
+    - TIME_MISMATCH: A001_C005.mxf timestamp is -5m40s away from slate slate:L7 time (outside 4m0s tolerance); code match retained for review
+    - TIME_MISMATCH: A001_C006.mxf timestamp is 6m10s away from slate slate:L6 time (outside 4m0s tolerance); code match retained for review
+    - DUPLICATE_SLATE_TAKE: scene 2 take 2 appears on 2 continuity rows: slate:L6,slate:L7
+  scene 3 take 1 -> review/missing_sound, sound=- shots=SH006 clips=A001_C007.mxf
+    - MISSING_SOUND: no sound file labeled scene 3 take 1
+  scene 3 take 2 [PICKUP] -> high/aligned, sound=SCN3_T02_PU.wav shots=SH007 clips=A001_C008.mxf
+  scene 4 take 1 -> review/missing_sound, sound=- shots=- clips=-
+    - MISSING_SOUND: no sound file labeled scene 4 take 1
+    - MISSING_CAMERA: no camera clip linked to scene 4 take 1
+Duplicate take labels
+  [slate] scene 2 take 2: slate:L6, slate:L7 (multiple continuity rows share the same scene/take)
+  [sound] scene 2 take 2: SCN2_T02.wav, SCN2_T02_alt.wav (multiple sound files carry the same scene/take label)
+Pickups (separate list)
+  [slate] 3/T2: continuity row marked pickup/补拍
+Missing sound (slated but no matching take label)
+  scene 3 take 1 (slate:L8)
+  scene 4 take 1 (slate:L10)
+Unmatched sound files
+  SCN5_T01_WILD.wav (labeled scene 5 take 1)
+Unmatched camera clips
+  A001_C009.mxf (shot SH008, no scene/take tag)
+  A001_C010.mxf (shot SH009, tagged scene 9 take 1)
