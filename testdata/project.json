@@ -1,0 +1,110 @@
+{
+  "title": "Episode 4 / ADR conform sample",
+  "fps": "24",
+  "timecode": "ndf",
+  "old": {
+    "revision": "script-v1",
+    "shots": [
+      {"id": "S01-01", "scene": "S01", "shot": "01", "source_id": "A001", "source_range": {"start": 1000, "end": 1100}},
+      {"id": "S01-02", "scene": "S01", "shot": "02", "source_id": "A002", "source_range": {"start": 2000, "end": 2100}},
+      {"id": "S01-03", "scene": "S01", "shot": "03", "source_id": "A003", "source_range": {"start": 3000, "end": 3100}},
+      {"id": "S01-04", "scene": "S01", "shot": "04", "source_id": "A004", "source_range": {"start": 4000, "end": 4100}},
+      {"id": "S01-06", "scene": "S01", "shot": "06", "source_id": "A006", "source_range": {"start": 6000, "end": 6100}},
+      {"id": "S01-07", "scene": "S01", "shot": "07", "source_id": "B001", "source_range": {"start": 7000, "end": 7100}}
+    ],
+    "cues": [
+      {
+        "id": "ADR-001", "character": "MARA", "shot_id": "S01-01",
+        "scene": "S01", "shot": "01", "source_id": "A001",
+        "line": "We don't have much time.",
+        "source_range": {"start": 1010, "end": 1050},
+        "lip_range": {"start": 1012, "end": 1048}
+      },
+      {
+        "id": "ADR-002", "character": "MARA", "shot_id": "S01-02",
+        "scene": "S01", "shot": "02", "source_id": "A002",
+        "line": "The train leaves at nine.",
+        "source_range": {"start": 2010, "end": 2060},
+        "lip_range": {"start": 2012, "end": 2058}
+      },
+      {
+        "id": "ADR-003", "character": "MARA", "shot_id": "S01-03",
+        "scene": "S01", "shot": "03", "source_id": "A003",
+        "line": "I can't let you do that.",
+        "source_range": {"start": 3010, "end": 3060},
+        "lip_range": {"start": 3012, "end": 3058}
+      },
+      {
+        "id": "ADR-004", "character": "MARA", "shot_id": "S01-04",
+        "scene": "S01", "shot": "04", "source_id": "A004",
+        "line": "Meet me at the station.",
+        "source_range": {"start": 4010, "end": 4050},
+        "lip_range": {"start": 4012, "end": 4048}
+      },
+      {
+        "id": "ADR-005", "character": "MARA", "shot_id": "S01-06",
+        "scene": "S01", "shot": "06", "source_id": "A006",
+        "line": "We have to move now.",
+        "source_range": {"start": 6010, "end": 6050},
+        "lip_range": {"start": 6012, "end": 6048}
+      },
+      {
+        "id": "ADR-006", "character": "MARA", "shot_id": "S01-07",
+        "scene": "S01", "shot": "07", "source_id": "B001",
+        "line": "You were right about him.",
+        "source_range": {"start": 7010, "end": 7050},
+        "lip_range": {"start": 7012, "end": 7048}
+      }
+    ]
+  },
+  "current": {
+    "revision": "picture-lock-v7",
+    "shots": [
+      {
+        "id": "S01-01", "scene": "S01", "shot": "01", "source_id": "A001",
+        "source_range": {"start": 990, "end": 1110},
+        "lines": [{
+          "id": "L001", "character": "MARA",
+          "text": "We don't have much time.",
+          "lip_range": {"start": 1012, "end": 1048}
+        }]
+      },
+      {
+        "id": "S01-02", "scene": "S01", "shot": "02", "source_id": "A002",
+        "source_range": {"start": 2000, "end": 2040},
+        "lines": [{
+          "id": "L002", "character": "MARA",
+          "text": "The train leaves at ten.",
+          "lip_range": {"start": 2012, "end": 2038}
+        }]
+      },
+      {
+        "id": "S01-03", "scene": "S01", "shot": "03", "source_id": "A003",
+        "source_range": {"start": 3000, "end": 3100},
+        "lines": [{
+          "id": "L003", "character": "MARA",
+          "text": "Run!",
+          "lip_range": {"start": 3015, "end": 3050}
+        }]
+      },
+      {
+        "id": "S01-06", "scene": "S01", "shot": "06", "source_id": "A006",
+        "source_range": {"start": 6000, "end": 6100},
+        "lines": [{
+          "id": "L006", "character": "MARA",
+          "text": "We have to move now.",
+          "lip_range": {"start": 6030, "end": 6060}
+        }]
+      },
+      {
+        "id": "S01-07", "scene": "S01", "shot": "07", "source_id": "B002",
+        "source_range": {"start": 7200, "end": 7240},
+        "lines": [{
+          "id": "L007", "character": "MARA",
+          "text": "You were right about him.",
+          "lip_range": {"start": 7205, "end": 7219}
+        }]
+      }
+    ]
+  }
+}
