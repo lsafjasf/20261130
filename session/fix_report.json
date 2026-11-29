@@ -1,0 +1,159 @@
+{
+  "analysis": {
+    "sample_rate": 48000,
+    "length": 24000,
+    "mix_peak": 1.5792770385742188,
+    "tolerance": 0.0015792770385742187,
+    "first_mismatch_sample": 16000,
+    "first_mismatch_residual": -0.003191426396369934,
+    "flagged": [
+      {
+        "stem": "session/bass.wav",
+        "region": 2,
+        "start": 16000,
+        "end": 24000,
+        "lag": 1,
+        "gain": 1.0000000012798886
+      }
+    ],
+    "regions": [
+      {
+        "region": 0,
+        "start": 0,
+        "end": 8000,
+        "stems": {
+          "session/kick.wav": {
+            "lag": 0,
+            "gain": 1.0,
+            "residual_ratio": 0.0,
+            "status": "ok"
+          },
+          "session/bass.wav": {
+            "lag": 0,
+            "gain": 1.0,
+            "residual_ratio": 0.0,
+            "status": "ok"
+          },
+          "session/pad.wav": {
+            "lag": 0,
+            "gain": 1.0,
+            "residual_ratio": 0.0,
+            "status": "ok"
+          },
+          "session/hats.wav": {
+            "lag": 0,
+            "gain": 1.0,
+            "residual_ratio": 2e-06,
+            "status": "ok"
+          }
+        }
+      },
+      {
+        "region": 1,
+        "start": 8000,
+        "end": 16000,
+        "stems": {
+          "session/kick.wav": {
+            "lag": 0,
+            "gain": 1.0,
+            "residual_ratio": 0.0,
+            "status": "ok"
+          },
+          "session/bass.wav": {
+            "lag": 0,
+            "gain": 1.0,
+            "residual_ratio": 0.0,
+            "status": "ok"
+          },
+          "session/pad.wav": {
+            "lag": 0,
+            "gain": 1.0,
+            "residual_ratio": 0.0,
+            "status": "ok"
+          },
+          "session/hats.wav": {
+            "lag": 0,
+            "gain": 1.0,
+            "residual_ratio": 1e-06,
+            "status": "ok"
+          }
+        }
+      },
+      {
+        "region": 2,
+        "start": 16000,
+        "end": 24000,
+        "stems": {
+          "session/kick.wav": {
+            "lag": 0,
+            "gain": 1.000606,
+            "residual_ratio": 0.01339,
+            "status": "ok"
+          },
+          "session/bass.wav": {
+            "lag": 1,
+            "gain": 1.0,
+            "residual_ratio": 0.0,
+            "status": "MISMATCH"
+          },
+          "session/pad.wav": {
+            "lag": 0,
+            "gain": 0.999996,
+            "residual_ratio": 0.014463,
+            "status": "ok"
+          },
+          "session/hats.wav": {
+            "lag": 0,
+            "gain": 0.996396,
+            "residual_ratio": 0.301907,
+            "status": "ok"
+          }
+        }
+      }
+    ],
+    "declared": {
+      "session/kick.wav": {
+        "start_sample": 0,
+        "delay_comp": 0,
+        "gain": 1.0
+      },
+      "session/bass.wav": {
+        "start_sample": 0,
+        "delay_comp": 0,
+        "gain": 1.0
+      },
+      "session/pad.wav": {
+        "start_sample": 0,
+        "delay_comp": 0,
+        "gain": 1.0
+      },
+      "session/hats.wav": {
+        "start_sample": 0,
+        "delay_comp": 0,
+        "gain": 1.0
+      }
+    }
+  },
+  "fix": {
+    "out_dir": "session/fixed",
+    "stems": {
+      "session/bass.wav": {
+        "written": "session/fixed/bass.wav",
+        "repaired_sample_ranges": [
+          [
+            16000,
+            24000
+          ]
+        ],
+        "regions": [
+          {
+            "start": 16000,
+            "end": 24000,
+            "lag": 1,
+            "gain": 1.0
+          }
+        ]
+      }
+    }
+  }
+}

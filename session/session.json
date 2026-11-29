@@ -1,0 +1,24 @@
+{
+  "stems": {
+    "kick": {
+      "start_sample": 0,
+      "delay_comp": 0,
+      "gain": 1.0
+    },
+    "bass": {
+      "start_sample": 0,
+      "delay_comp": 0,
+      "gain": 1.0
+    },
+    "pad": {
+      "start_sample": 0,
+      "delay_comp": 0,
+      "gain": 1.0
+    },
+    "hats": {
+      "start_sample": 0,
+      "delay_comp": 0,
+      "gain": 1.0
+    }
+  }
+}
