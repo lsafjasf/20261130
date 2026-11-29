@@ -1,0 +1,14 @@
+{
+  "tolerance_frames": 2,
+  "operations": [
+    {"op": "trigger", "event_id": "goal-2026-11-30", "in": 1200, "out": 1320, "operator_id": "auto"},
+    {"op": "trigger", "event_id": "goal-2026-11-30", "in": 1201, "out": 1320, "operator_id": "auto"},
+    {"op": "trigger", "event_id": "goal-2026-11-30", "in": 1200, "out": 1319, "operator_id": "auto"},
+    {"op": "clip", "event_id": "goal-2026-11-30", "clip_id": "clip-a", "in": 1201, "out": 1320},
+    {"op": "clip", "event_id": "goal-2026-11-30", "clip_id": "clip-b", "in": 1200, "out": 1320},
+    {"op": "clip", "event_id": "goal-2026-11-30", "clip_id": "clip-c", "in": 1200, "out": 1319},
+    {"op": "select", "event_id": "goal-2026-11-30", "clip_id": "clip-b", "operator_id": "director-1"},
+    {"op": "clip", "event_id": "goal-2026-11-30", "clip_id": "clip-late", "in": 1200, "out": 1320},
+    {"op": "trigger", "event_id": "goal-2026-11-30", "in": 1201, "out": 1319, "operator_id": "auto"}
+  ]
+}
